@@ -16,7 +16,7 @@ ffprobe -version
 curl.exe --version
 ```
 
-FFmpeg/ffprobe 및 curl은 원본 음원부터 처리하는 경로에 필요하다. 패키지 설치가 실패하면 임의로 버전을 바꾸기 전에 환경과 오류를 기록한다. 현재 루트 requirements.txt는 EDA 범위이며 후속 모델링 단계에서 실제 기존 요구사항과 통합한다.
+FFmpeg/ffprobe 및 curl은 원본 음원부터 처리하는 경로에 필요하다. 패키지 설치가 실패하면 임의로 버전을 바꾸기 전에 환경과 오류를 기록한다. 루트 requirements.txt는 원본 FMA 통합 실험의 기존 버전을 보존한다.
 
 ## 현재 가능한 범위
 
@@ -33,6 +33,6 @@ python src/audit_audio_features.py --require-complete
 
 ## 후속 작업
 
-FMA 모델링·외부 추천 및 Sprint 실험의 실행 명령은 실제 코드가 올라오는 브랜치에서 기존 원본 README와 대조해 추가한다. 특히 Sprint는 experiments/linedance/를 독립 실행 루트로 유지한다. 원본/변형 음원, 대용량 모델 및 제한된 입력은 팀 내 허용된 위치에서 공급한다.
+FMA 회귀 결과 확인과 원본 입력을 사용하는 재실행 방법은 [FMA_MODELING.md](FMA_MODELING.md)를 참조한다. 외부 추천 및 Sprint 실험 명령은 후속 반영한다. 특히 Sprint는 experiments/linedance/를 독립 실행 루트로 유지한다. 원본/변형 음원, 대용량 모델 및 제한된 입력은 팀 내 허용된 위치에서 공급한다.
 
 GitHub 인증은 개인 환경에서 관리하며 토큰을 코드·노트북·커밋에 포함하지 않는다.

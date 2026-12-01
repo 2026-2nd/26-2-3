@@ -1,0 +1,16 @@
+removed_feature,reference,mae_difference,ci_lower,ci_upper,bootstrap_repeats,unit,interpretation
+tempo_bpm,full,0.002520162141847089,0.000867639622275308,0.004158904031481129,2000,artist,exploratory unadjusted paired percentile interval
+beat_regularity,full,0.0009169305319789214,-8.018319133020683e-05,0.001912428629038971,2000,artist,exploratory unadjusted paired percentile interval
+onset_density,full,0.003672552425191361,0.0008749644227744762,0.006732263989868362,2000,artist,exploratory unadjusted paired percentile interval
+onset_strength_mean,full,0.0161131473552933,0.010035029413993922,0.022723092705238496,2000,artist,exploratory unadjusted paired percentile interval
+rms_mean,full,0.0007553105647389396,-1.810990618292602e-05,0.001555385443246791,2000,artist,exploratory unadjusted paired percentile interval
+rms_std,full,0.0007061213370879016,-0.0005384639362197086,0.0018815845573504225,2000,artist,exploratory unadjusted paired percentile interval
+low_band_power_ratio,full,-2.0213404004387244e-05,-0.0008438754173271109,0.0007886882394035084,2000,artist,exploratory unadjusted paired percentile interval
+spectral_centroid_mean,full,0.0003236919236100804,-0.000305287932714754,0.0009462771768348056,2000,artist,exploratory unadjusted paired percentile interval
+spectral_bandwidth_mean,full,-6.16731331940612e-05,-0.0008168024478294999,0.0006779162015723546,2000,artist,exploratory unadjusted paired percentile interval
+spectral_rolloff_mean,full,6.49602983343552e-05,-0.0006482624160956209,0.0007674616533441628,2000,artist,exploratory unadjusted paired percentile interval
+zero_crossing_rate_mean,full,0.0003817920361639484,-0.0006476525703608886,0.001639622810203563,2000,artist,exploratory unadjusted paired percentile interval
+spectral_flatness_mean,full,-0.00028929142568367955,-0.001025793053969707,0.0004357755633276881,2000,artist,exploratory unadjusted paired percentile interval
+mfcc2_mean,full,-5.647017430372441e-05,-0.000707003968324462,0.0006339408025736571,2000,artist,exploratory unadjusted paired percentile interval
+percussive_energy_ratio,full,0.00035713646719183023,-0.0004719446382751772,0.0011570475720744514,2000,artist,exploratory unadjusted paired percentile interval
+beat_clarity,full,0.004923479324188048,0.0027650252173998737,0.006795452417590703,2000,artist,exploratory unadjusted paired percentile interval

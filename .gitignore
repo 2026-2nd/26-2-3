@@ -229,3 +229,17 @@ audio/
 *.m4a
 *.aac
 data/original/data/pipeline/raw/
+
+# Team 3: restricted local artifacts; exceptions require explicit review
+/local_inputs/
+/private_data/
+*.zip
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.pem
+*.key
+/experiments/linedance/inputs/clips/
+/experiments/linedance/demo_audio/

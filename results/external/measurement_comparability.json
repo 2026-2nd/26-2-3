@@ -1,0 +1,10 @@
+{
+  "overlap_fma_tracks": 6,
+  "train_validation_scored_pairs": 6,
+  "test_labels_used": false,
+  "calibration_fitted": false,
+  "interchangeability_established": false,
+  "decision": "Do not transfer the Spotify representative interval to the Echo Nest prediction axis",
+  "reason": "Very small non-random overlap, incomplete recording identity, potentially different analysis versions and segments",
+  "observed_train_validation_absolute_difference_mean": 0.059870904916666655
+}

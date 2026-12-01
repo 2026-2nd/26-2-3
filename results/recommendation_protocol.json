@@ -1,0 +1,14 @@
+{
+  "frozen_at_kst": "2026-11-17T01:12:14.523597+09:00",
+  "ranking_results_not_inspected": true,
+  "random_seed": 42,
+  "candidate_sampling": "500 FMA Medium tracks from artists disjoint from all5258 modeling tracks; metadata-only seed42 sample; exclude PCM duplicates and failed audio",
+  "reference_cohort": "Legally offered, documented actual line-dance songs; availability-selected; central30seconds per FMA recipe; final n recorded separately",
+  "preprocessing": "Fit median imputer, IQR RobustScaler, LedoitWolf covariance to FMA training rows only",
+  "main_feature_rule": "Minimal feature set reaching80percent of mean absolute validation SHAP of selected model; descriptive salience criterion, not significant-feature selection",
+  "similarity": "0.5*all15Mahalanobis/sqrt15 normalized bymedian training-to-reference distance +0.5*SHAP-weighted main-feature RMS normalized similarly; use minimum over actual references",
+  "selection": "20smallest distances; atmostoneperartist",
+  "danceability_in_ranking": false,
+  "spotify_range_applied_to_echo_predictions": false,
+  "evaluation": "Acoustic retrieval case study; no human suitability assessment, no claim of validated recommendation precision"
+}

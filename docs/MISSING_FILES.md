@@ -7,3 +7,7 @@
 - 모델링 데이터/학습 모델/결과 CSV: 팀 내부 원본 보유와 공개 저장소 반영을 구분. 공개 가능 범위 검토 중.
 
 2026-12-01 사용자가 보유한 원본 자료 취합을 종료했다. 과거 파일을 찾느라 통합을 지연하지 않으며, 존재하지 않는 실행 기록을 만들지 않는다.
+
+## 2026-12-01 새 대화 접근 범위
+
+이전 인벤토리의 확보 상태와 현재 작업 환경에서 직접 읽을 수 있는 자료를 구분한다. 현재 프로젝트 첨부 및 원격 브랜치 목록을 확인했으나 LineDance_Result_Sprint_결과패키지.zip, Advanced_LineDance_Hypothesis_Results(1).zip, Advanced_LineDance_15Features_Analysis(1).zip, line_dance_comparison93(1).zip, Team3_FMA_initial_20261110.zip, Project_Handoff.zip 본문에는 접근하지 못했다. 이전 확보 기록을 삭제하거나 자료가 소실되었다고 단정하지 않는다. FMA_LineDance_Project.zip 및 제공 음원 ZIP은 접근 가능하다. 자료 수집 종료 방침을 유지하며 현재 확인 가능한 자료로 작업하고, 원본이 필요한 단계는 미검증으로 기록한다. 새로운 설정/분할로 기존 실험 수치를 재구성하지 않는다.

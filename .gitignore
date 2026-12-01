@@ -258,3 +258,17 @@ data/original/data/pipeline/raw/
 /results/reproduction_rerun*/
 /figures/saved_modeling_summary/
 /figures/rerun_*/
+
+# Track-level reference outputs and SHAP sample IDs remain local
+/results/external/primary_analysis_tracks.csv
+/results/external/source_score_overlap_train_validation.csv
+/results/recommendations/all_candidate_predictions.csv
+/results/recommendations/recommended_20.csv
+/results/recommendations/excluded_candidates.csv
+/results/recommendations/reference_features_and_predictions.csv
+/results/recommendations/reference_feature_summary.csv
+/results/recommendation_window_sensitivity/candidate_rank_comparison.csv
+/results/recommendation_window_sensitivity/first30_*.csv
+/results/recommendation_window_sensitivity/reference_15_feature_window_differences.csv
+/results/recommendation_window_sensitivity/window_sensitivity_summary.json
+/results/modeling/selected_model_shap_meta.json

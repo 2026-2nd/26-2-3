@@ -33,6 +33,12 @@ python src/audit_audio_features.py --require-complete
 
 ## 후속 작업
 
-FMA 회귀 결과 확인과 원본 입력을 사용하는 재실행 방법은 [FMA_MODELING.md](FMA_MODELING.md)를 참조한다. 외부 추천 및 Sprint 실험 명령은 후속 반영한다. 특히 Sprint는 experiments/linedance/를 독립 실행 루트로 유지한다. 원본/변형 음원, 대용량 모델 및 제한된 입력은 팀 내 허용된 위치에서 공급한다.
+FMA 회귀 결과 확인과 원본 입력을 사용하는 재실행 방법은 [FMA_MODELING.md](FMA_MODELING.md)를 참조한다. 외부 참조·추천 실행은 아래 안내를 따르며 Sprint 실험 명령은 후속 반영한다. 특히 Sprint는 experiments/linedance/를 독립 실행 루트로 유지한다. 원본/변형 음원, 대용량 모델 및 제한된 입력은 팀 내 허용된 위치에서 공급한다.
 
 GitHub 인증은 개인 환경에서 관리하며 토큰을 코드·노트북·커밋에 포함하지 않는다.
+
+## 외부 참조 및 추천 분석
+
+[참조 연구 및 재검증 안내](LINEDANCE_REFERENCE.md)의 원본 입력 경로 및 명령을 사용한다. 공개 집계표만 확인하려면 notebooks/03_linedance_reference/summary.ipynb를 실행한다. 원본 다운로드 없이 결과를 읽으며, 재분석 시에는 원본과 분리한 복사본을 사용한다.
+
+VSCode에서 공개 요약 노트북을 실행할 경우 별도의 Jupyter Python 커널이 필요하다. 예: `python -m pip install ipykernel` 후 VSCode Jupyter 확장에서 프로젝트의 .venv를 커널로 선택한다. 이 추가 안내는 기존 FMA 학습 requirements와 실험 설정을 변경하지 않는다.

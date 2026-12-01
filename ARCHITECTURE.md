@@ -43,3 +43,7 @@ FMA 원본 → 13특성 및 15특성 CSV → track_id로 고정 split 결합 →
 공통 기준은 docs/CONTRACTS.md를 따른다. 후속 실험의 실제 파일 위치 및 명령은 각 작업 브랜치에서 갱신한다.
 
 FMA 모델링 진입점과 재현 범위는 [docs/FMA_MODELING.md](docs/FMA_MODELING.md)를 참조한다.
+
+## 2026-12-01 반영 현황 추가
+
+FMA 회귀 코드와 집계표는 PR #3 병합 완료. 외부 수집·매칭·분포 검정·척도 비교·추천·구간 민감도 원본 코드 8개는 루트 src/에 이관하며, 기존 데이터와 모델 경로를 유지한다. 공개 집계표만으로 실행하는 별도 요약 노트북을 추가한다. 전체 재실행에 필요한 입력 및 공개 범위는 [LINEDANCE_REFERENCE](docs/LINEDANCE_REFERENCE.md)를 따른다.

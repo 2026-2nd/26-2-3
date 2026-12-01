@@ -1,0 +1,37 @@
+{
+  "status": "exploratory_acoustic_retrieval_complete",
+  "selected_count": 20,
+  "candidate_count": 498,
+  "reference_n": 1,
+  "reference_artists": 1,
+  "reference_songs": [
+    "Show It Off"
+  ],
+  "prediction_model": "XGBoost",
+  "prediction_features": 15,
+  "same_artist_or_track_as_modeling": false,
+  "excluded_total": 0,
+  "exact_original_pcm_duplicates_excluded": 0,
+  "exact_within_candidate_pcm_duplicates_excluded": 0,
+  "missing_license_excluded": 0,
+  "main_feature_count": 6,
+  "main_features": [
+    "onset_strength_mean",
+    "onset_density",
+    "beat_clarity",
+    "tempo_bpm",
+    "rms_std",
+    "zero_crossing_rate_mean"
+  ],
+  "main_feature_rule": "Smallest cumulative mean absolute validation SHAP set >=80%; salience rule, not a significance test",
+  "similarity_rule": "Half train-median-normalized LedoitWolf Mahalanobis distance on all15 robust-scaled features, half train-median-normalized SHAP-weighted RMS distance on majorfeatures; minimum across actual references",
+  "all15_distance_training_median": 1.350505127108666,
+  "major_distance_training_median": 1.000947368278934,
+  "spotify_range_applied": false,
+  "danceability_used_for_ranking": false,
+  "score_comparability": "Not established. Echo predictions are reported separately and not matched against Spotify IQR.",
+  "suitability_validation": "No blinded listening, choreography assessment, or external score calibration; these are audition candidates",
+  "cohort_limitation": "Availability-selected acoustic reference cohort is separate from32score-matchedtracks. A tinycohort cannot establish15feature ranges representative of all linedance music.",
+  "reference_external_prediction_performance_evaluated": false,
+  "reference_external_performance_reason": "No verified paired comparable external scores for the acquired recordings"
+}

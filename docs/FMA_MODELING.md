@@ -11,7 +11,7 @@ python -m pip install pandas matplotlib
 python src/plot_saved_modeling_summary.py
 ```
 
-공개 집계표에서 8개 그림을 figures/saved_modeling_summary/에 생성한다. 노트북은 notebooks/02_fma_modeling/summary.ipynb를 사용한다(Jupyter 환경 필요). 그림 생성 스크립트는 별도 복사본에서 실제 실행했다. 노트북 자체의 커널 실행은 이번 이관 검증 범위가 아니다.
+공개 집계표에서 8개 그림을 figures/saved_modeling_summary/에 생성한다. 노트북은 notebooks/02_fma_modeling/summary.ipynb를 사용한다(Jupyter 환경 필요). 그림 생성 스크립트는 별도 복사본에서 실제 실행했다. 2026-12-01 후속 검증에서 원격 노트북의 코드 셀 2개를 새 임시 디렉터리의 Jupyter 커널에서 정상 실행하고 그림 8개 표시를 확인했다.
 
 ## 원본과 동일한 입력으로 재실행
 
@@ -56,3 +56,13 @@ python src/explain_models.py --kind augmented15 --run-name rerun_01 --plots-only
 - 기존 Test 예측 783곡의 지표 재계산: MAE 0.08928307103563217, RMSE 0.11221161004485954, R² 0.6597262304133406. 기존 저장 지표와 수치 오차 범위 내 일치.
 - 새 공개 집계 그래프 생성 스크립트 실행으로 그림 8개 확인. 기존 그래프 바이너리는 미이관.
 - 원본 학습 및 SHAP 계산을 다시 실행한 것은 아니며, 기존 원본 모델과 곡별 입력은 별도 보관 상태이다.
+
+## 2026-12-01 후속 이관 검증
+
+- 원본 ZIP SHA-256: `e6964db0089709a3267928bca8c663349f99e8be55d0ae80471659bdd2696dc3`. ZIP CRC 검사 통과.
+- 비교 기준 커밋: `439e7c8e2b13dec6b3453ea1867e724188618f32`.
+- 기존 EDA 코드 3개와 신규 이관 코드 5개, 환경 파일 2개, 집계 결과 14개 등 원본 파일 24개에서 Git blob SHA-1을 직접 계산해 원격 Git 객체와 대조: **24/24 일치**. 추가 그림 생성 스크립트도 로컬 검증본과 동일하다.
+- 원본에 저장된 Test 783곡 예측에서 MAE 0.08928307103563217, RMSE 0.11221161004485954, R² 0.6597262304133406을 재계산하였다. 저장 결과와 부동소수점 오차 범위에서 일치한다.
+- 별도 임시 폴더에 공개 집계표와 그래프 생성 코드만 복사해 그림 8개 생성을 확인했다. 원격 노트북의 두 코드 셀을 Jupyter 커널에서 동일하게 실행하여 8개 그림 표시도 확인했다.
+- 이번 결과 확인 환경: Python 3.13.5, numpy 2.3.5, pandas 2.2.3, matplotlib 3.10.8, scikit-learn 1.8.0, nbclient 0.10.4, nbformat 5.10.4, ipykernel 7.2.0. 기존 학습 환경(Python 3.12.14)과 구분한다.
+- 원본 데이터부터 전체 재학습, 새로운 SHAP 계산, 공개 저장소에서의 전체 학습 재현은 수행하지 않았다. 기존 공개 범위와 팀원 PR 검토 방침을 유지한다.

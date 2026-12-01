@@ -1,0 +1,43 @@
+{
+  "purpose": "Recorded original experiment contract; not automatically loaded by existing scripts",
+  "n_tracks": 5258,
+  "n_artists": 1622,
+  "target": "danceability",
+  "id": "track_id",
+  "seed": 42,
+  "split": {
+    "train": 3678,
+    "validation": 797,
+    "test": 783,
+    "group": "artist"
+  },
+  "feature_set": [
+    "tempo_bpm",
+    "beat_regularity",
+    "onset_density",
+    "onset_strength_mean",
+    "rms_mean",
+    "rms_std",
+    "low_band_power_ratio",
+    "spectral_centroid_mean",
+    "spectral_bandwidth_mean",
+    "spectral_rolloff_mean",
+    "zero_crossing_rate_mean",
+    "spectral_flatness_mean",
+    "mfcc2_mean",
+    "percussive_energy_ratio",
+    "beat_clarity"
+  ],
+  "sample_rate_hz": 22050,
+  "max_seconds": 30,
+  "min_seconds": 25,
+  "frame_length": 2048,
+  "hop_length": 512,
+  "selection_metric": "validation MAE",
+  "selected_model": "XGBoost B15",
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2"
+  ]
+}

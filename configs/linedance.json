@@ -1,0 +1,41 @@
+{
+  "purpose": "Recorded Sprint experiment contract; not automatically loaded by existing scripts",
+  "n_tracks": 93,
+  "groups": {
+    "beginner": 15,
+    "advanced": 15,
+    "line_other": 15,
+    "ballad": 16,
+    "idol_dance": 16,
+    "hiphop": 16
+  },
+  "label_status": "provisional collection-group labels",
+  "classification": {
+    "difficulty_n": 30,
+    "line_vs_ballad_n": 46,
+    "cv_folds": 5,
+    "feature_count": 7,
+    "metrics": [
+      "accuracy",
+      "F1",
+      "ROC-AUC"
+    ]
+  },
+  "sample_rate_hz": 22050,
+  "clip_seconds": 30,
+  "transforms": {
+    "n_ballads": 16,
+    "regular_light": {
+      "drum_rms_ratio": 0.12
+    },
+    "regular_strong": {
+      "drum_rms_ratio": 0.28
+    },
+    "shuffled_strong_control": {
+      "drum_rms_ratio": 0.28
+    },
+    "rms_match_original": true,
+    "change_pitch_or_speed": false
+  },
+  "evaluation": "Frozen FMA model predictions; not human dance suitability"
+}

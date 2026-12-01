@@ -1,0 +1,3 @@
+method,reference_recordings,candidate_count,selected_per_window,top20_overlap_count,top20_overlap_fraction,top20_union_count,top20_jaccard,all_candidate_rank_spearman,median_absolute_rank_change,maximum_absolute_rank_change,all15_training_distance_normalizer,major_training_distance_normalizer
+fixed_center30_normalization,1,498,20,2,0.1,38,0.05263157894736842,0.8217778069046873,43.0,377,1.350505127108666,1.000947368278934
+reference_specific_normalization,1,498,20,2,0.1,38,0.05263157894736842,0.8235753949536853,43.0,378,1.3377790182240958,0.9389330092436663

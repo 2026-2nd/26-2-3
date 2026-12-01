@@ -1,0 +1,25 @@
+{
+  "primary_n": 32,
+  "primary_artist_clusters": 30,
+  "reference_n": 81069,
+  "matched_controls_n": 160,
+  "equivalent_release_sensitivity_n": 41,
+  "exact_id_n": 6,
+  "line_recordings_excluded_from_background": 51,
+  "primary_iqr": [
+    0.61625,
+    0.7967500000000001
+  ],
+  "primary_p10_p90": [
+    0.597,
+    0.8557
+  ],
+  "reference_label": "Other available Spotify recording units; true line-dance status unknown",
+  "causal_or_population_claim": false,
+  "spotify_range_applied_to_echo_model": false,
+  "recommendation_threshold_validated": false,
+  "source_dependence": "Three curators; Loic tracker and linked Spotify playlist are one curator and supply 28 of 32 primary tracks; groups overlap; artist bootstrap does not remove curator bias",
+  "matched_tests_limitation": "Classical tests do not account for matched-set dependence or repeated control artists; exploratory sensitivity only",
+  "holm_scope": "Three tests within each comparison; not across all sensitivity comparisons",
+  "genre_limitation": "Dataset genre labels include curation categories; matching is a sensitivity analysis, not a causal adjustment"
+}

@@ -1,0 +1,7 @@
+statistic,estimate,ci95_low,ci95_high,method,repetitions,n_artist_clusters,note
+mean,0.71415625,0.6757267379679145,0.7568131552419355,Primary-artist cluster percentile bootstrap; fixed reference collection,5000,30,Conditional on three observed source curators; does not model curator-selection uncertainty
+median,0.6845,0.643,0.768,Primary-artist cluster percentile bootstrap; fixed reference collection,5000,30,Conditional on three observed source curators; does not model curator-selection uncertainty
+iqr,0.1805000000000001,0.11099374999999999,0.23199999999999998,Primary-artist cluster percentile bootstrap; fixed reference collection,5000,30,Conditional on three observed source curators; does not model curator-selection uncertainty
+variance_ratio,0.40124604977847245,0.2456910842634492,0.5307606225566712,Primary-artist cluster percentile bootstrap; fixed reference collection,5000,30,Conditional on three observed source curators; does not model curator-selection uncertainty
+q1,0.61625,0.606,0.656,Primary-artist cluster percentile bootstrap; fixed reference collection,5000,30,Conditional on three observed source curators; does not model curator-selection uncertainty
+q3,0.7967500000000001,0.7296875,0.8545,Primary-artist cluster percentile bootstrap; fixed reference collection,5000,30,Conditional on three observed source curators; does not model curator-selection uncertainty

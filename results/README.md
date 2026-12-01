@@ -1,3 +1,3 @@
 # FMA 실험 결과
 
-원본 결과를 modeling/, reproduction/, external/, recommendations/, recommendation_window_sensitivity/에 기존 경로대로 배치할 예정이다. 공개 가능 여부 확인 및 원본 대조 전에는 실제 결과 파일을 반영하지 않는다. 결과 요약은 [실험 목록](../docs/EXPERIMENT_LOG.md) 참조.
+modeling/에 기존 2026-11-17 실험의 비식별 집계표와 검증 기록을 보존한다. reproduction/에 기존 13특성 재현 비교표를 보존한다. [FMA 모델링 안내](../docs/FMA_MODELING.md) 참조. 원본 곡별 예측, 모델, 외부 입력 데이터 및 추가 결과는 공개 가능 범위 검토 후 반영한다. 기존 저장 결과를 덮어쓰지 말고 새 실행 이름을 사용한다.

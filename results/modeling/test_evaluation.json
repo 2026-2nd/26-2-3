@@ -1,0 +1,18 @@
+{
+  "evaluated_kst": "2026-11-17T01:21:24+09:00",
+  "frozen_manifest_sha256": "4ed0fbc3a37550ff9806b814bba342525cecd8ed759265095c15d56eff254b08",
+  "selected_model_test": {
+    "id": "augmented15_B15",
+    "model": "XGBoost",
+    "condition": "B15",
+    "experiment": "augmented15",
+    "n_features": 15,
+    "n_test": 783,
+    "mae": 0.08928307105654569,
+    "rmse": 0.11221160998502776,
+    "r2": 0.6597262307762117
+  },
+  "n_frozen_models_evaluated": 26,
+  "no_post_test_tuning": true,
+  "bootstrap_repeats": 2000
+}

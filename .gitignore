@@ -243,3 +243,18 @@ data/original/data/pipeline/raw/
 *.key
 /experiments/linedance/inputs/clips/
 /experiments/linedance/demo_audio/
+
+# Local FMA inputs and independent reproduction runs
+/data/original/data/*.csv
+/data/original/data/*.json
+/data/original/data/pipeline/pilot_track_ids.csv
+/data/processed/*
+!/data/processed/README.md
+/data/external/*
+!/data/external/README.md
+/models/*
+!/models/README.md
+/results/modeling_*/
+/results/reproduction_rerun*/
+/figures/saved_modeling_summary/
+/figures/rerun_*/

@@ -10,10 +10,10 @@
 | --- | --- | --- |
 | main | 검토된 제출본 | 직접 push 금지 |
 | feature/eda | FMA EDA (PR #1 병합 완료) | 완료 |
-| feature/project-structure | README 및 공통 규칙·구조 | 팀원 검토 후 |
-| feature/fma-modeling | 13/15특성 회귀 모델링 | 팀원 검토 후 |
-| feature/linedance-reference | 외부 분포 및 추천 | 팀원 검토 후 |
-| feature/linedance-classification | 난이도 집단 분류 | 팀원 검토 후 |
+| feature/project-structure | README 및 공통 규칙·구조 (PR #2 병합) | 완료 |
+| feature/fma-modeling | 13/15특성 회귀 모델링 (PR #3 병합) | 완료 |
+| feature/linedance-reference | 외부 분포 및 추천 (PR #4 병합) | 완료 |
+| feature/linedance-classification | 난이도 집단 분류; 입력 사전 검증 완료, 원본 분류 이관 미완료 | 원본 검증 후 팀원 검토 |
 | feature/audio-transformation | 음원 변형·평가 | 팀원 검토 후 |
 | fix/reproducibility | 재현성과 오류 수정 | 팀원 검토 후 |
 | feature/final-report | 최종 보고서 및 발표 | 팀원 검토 후 |

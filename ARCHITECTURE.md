@@ -47,3 +47,7 @@ FMA 모델링 진입점과 재현 범위는 [docs/FMA_MODELING.md](docs/FMA_MODE
 ## 2026-12-01 반영 현황 추가
 
 FMA 회귀 코드와 집계표는 PR #3 병합 완료. 외부 수집·매칭·분포 검정·척도 비교·추천·구간 민감도 원본 코드 8개는 루트 src/에 이관하며, 기존 데이터와 모델 경로를 유지한다. 공개 집계표만으로 실행하는 별도 요약 노트북을 추가한다. 전체 재실행에 필요한 입력 및 공개 범위는 [LINEDANCE_REFERENCE](docs/LINEDANCE_REFERENCE.md)를 따른다.
+
+## 2026-12-01 PR #4 병합 이후
+
+외부 분포·추천은 PR #4로 병합 완료. feature/linedance-classification은 그 병합 커밋에서 시작한다. experiments/linedance/src/audit_input_archives.py는 제공 원본 ZIP의 사전 검증 전용 신규 도구이다. 결과는 experiments/linedance/results/input_archive_audit.json에 집계 형태로 보존한다. 원본 Sprint 분류 코드·manifest·고정 fold는 아직 이관하지 못했다. [LINEDANCE_CLASSIFICATION](docs/LINEDANCE_CLASSIFICATION.md) 참조.

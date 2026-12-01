@@ -11,3 +11,7 @@
 ## 2026-12-01 새 대화 접근 범위
 
 이전 인벤토리의 확보 상태와 현재 작업 환경에서 직접 읽을 수 있는 자료를 구분한다. 현재 프로젝트 첨부 및 원격 브랜치 목록을 확인했으나 LineDance_Result_Sprint_결과패키지.zip, Advanced_LineDance_Hypothesis_Results(1).zip, Advanced_LineDance_15Features_Analysis(1).zip, line_dance_comparison93(1).zip, Team3_FMA_initial_20261110.zip, Project_Handoff.zip 본문에는 접근하지 못했다. 이전 확보 기록을 삭제하거나 자료가 소실되었다고 단정하지 않는다. FMA_LineDance_Project.zip 및 제공 음원 ZIP은 접근 가능하다. 자료 수집 종료 방침을 유지하며 현재 확인 가능한 자료로 작업하고, 원본이 필요한 단계는 미검증으로 기록한다. 새로운 설정/분할로 기존 실험 수치를 재구성하지 않는다.
+
+### PR #4 병합 후 확인
+
+현재 제공 FMA 통합 ZIP 및 fma_modeling.zip의 내부 파일 목록에도 Sprint 분류/변형 원본 코드와 결과 패키지가 확인되지 않았다. 93곡의 원본 음원 ZIP은 직접 검사하여 정상 디코딩을 확인했으나 원래 Sprint manifest/클립/피처 캐시/7개 피처 목록/고정 fold/OOF 예측과 대응할 수 없다. 이전 자료 확보 기록은 유지하고 현재 접근 불가 상태만 추가한다. 기존 수치와 결과는 변경하지 않는다.

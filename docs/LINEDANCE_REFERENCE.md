@@ -56,3 +56,14 @@ python src/recommend_window_sensitivity.py
 - 검증 환경 Python 3.13.5, numpy 2.3.5, pandas 2.2.3, scipy 1.17.0, scikit-learn 1.8.0, matplotlib 3.10.8, xgboost 3.1.3, joblib 1.5.3, lxml 6.1.1. 기존 학습 환경(Python 3.12.14)과 구분한다.
 
 모든 원본 코드·곡별 데이터의 전체 공개 및 새 원음원 취득부터의 재현은 수행하지 않았다. 실험의 부정적 결과를 숨기지 않고 최종 보고서의 연구 발전 과정에 포함한다.
+
+## 2026-12-01 새 대화에서의 최종 원격 대조 및 재실행
+
+- 검증 대상 커밋: `cf6fa44402f290c9b04317c929e0635afe4d36d4`; 기준 main: `f67ac53ed47109433dc7bd120e26108a1009ef41`. PR #1~#3 병합 확인, 변경 파일 35개, main 대비 ahead 1 / behind 0.
+- 첨부 원본 ZIP SHA-256: `e6964db0089709a3267928bca8c663349f99e8be55d0ae80471659bdd2696dc3`, CRC 검사 정상. 원본 22개 파일의 Git blob SHA-1을 직접 계산하여 원격 Git tree 및 reference_original_blob_sha1.csv와 대조, 전부 일치. 신규 Python 8개 구문 검사 통과.
+- reference_input_sha256.csv의 20개 파일 및 FMA_MODELING.md의 학습 데이터·분할·메타데이터·15특성 CSV·동결 모델 5개 모두 기존 해시와 일치하며 재실행 전후 입력 바이트 동일.
+- 원본과 분리된 임시 디렉터리에서 `python src/analyze_external.py`, `python src/compare_measurement_sources.py`, `python src/recommend.py`, `python src/recommend_window_sensitivity.py` 각각 종료 코드 0. 집계 CSV 7개는 수치 최대 절대차 0 (rtol=1e-8, atol=1e-10), 집계 JSON 4개는 파싱 내용 동일(추천 protocol은 기존 보존 파일). 곡별 전체 예측 CSV 498행, 상위 20행, 구간별 순위 비교 CSV 498행도 동일 허용오차 내 수치 및 행 순서 일치(최대 절대차 0). 중심 구간 점수 재계산 오차 4.440892098500626e-16.
+- 원격 요약 노트북의 Git blob SHA-1 `7d4ad25ba252e08621df255499a83ab1932cb442`과 동일한 파일을 별도 폴더에서 검증. 공개 집계 CSV 3개만 공급한 후 nbformat 검증 및 새 Python 3 Jupyter 커널에서 코드 셀 2개 정상 실행, 그림 PNG 2개 표시 확인. 실행 결과가 포함된 노트북을 업로드하지 않음.
+- 실제 재실행 환경: Python 3.13.5, numpy 2.3.5, pandas 2.2.3, scipy 1.17.0, scikit-learn 1.8.0, matplotlib 3.10.8, xgboost 3.1.3, joblib 1.5.3, lxml 6.1.1, nbclient 0.10.4, nbformat 5.10.4, ipykernel 7.2.0. 원래 학습 환경 및 Windows 전체 재현과 구분한다.
+- 원격 변경 경로 및 이관 원본 22개에서 일반 이메일·국내 휴대전화·대표 비밀키/토큰 패턴을 검사하여 해당 패턴 미검출. 제한 입력·음원·모델 바이너리·곡별 출력은 신규 반영하지 않음. 패턴 검사는 완전한 개인정보 및 라이선스 심사가 아니며 팀원의 공개 범위 검토는 별도 필요하다.
+- 결론: 기존 입력 재분석과 공개 집계 확인 검증 완료. 원본 코드·기존 지표·실험 결정 변경 없음. 외부 웹 재수집, 새 음원 추출, 전체 재학습, Windows 실행 및 실제 청취 검증은 미실시. PR 작성·검토·병합은 팀원 직접 수행.

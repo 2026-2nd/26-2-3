@@ -1,0 +1,196 @@
+﻿feature,group,n,r
+tempo_bpm,전체 (장르 평균 제거),3571,-0.025716814434798587
+tempo_bpm,Blues,34,0.004781312694059092
+tempo_bpm,Classical,136,0.04017077601596553
+tempo_bpm,Electronic,829,0.06708820431345638
+tempo_bpm,Experimental,6,0.4810627201269555
+tempo_bpm,Folk,320,-0.009983191459906228
+tempo_bpm,Hip-Hop,423,-0.03095883987409599
+tempo_bpm,Instrumental,50,0.10743717030633598
+tempo_bpm,International,66,-0.04555970990435731
+tempo_bpm,Jazz,101,-0.10347767765904695
+tempo_bpm,Old-Time / Historic,198,0.06004466513649601
+tempo_bpm,Pop,161,-0.05433783149466978
+tempo_bpm,Rock,1247,-0.11054506718263124
+beat_regularity,전체 (장르 평균 제거),3564,0.18649205619232326
+beat_regularity,Blues,34,0.17106997958323789
+beat_regularity,Classical,134,0.14559102658531192
+beat_regularity,Electronic,827,0.14054990443059978
+beat_regularity,Experimental,6,-0.08415334130599283
+beat_regularity,Folk,320,0.30773463623849295
+beat_regularity,Hip-Hop,423,0.2424742740754064
+beat_regularity,Instrumental,50,0.26194084944597545
+beat_regularity,International,66,-0.04736997943953088
+beat_regularity,Jazz,99,0.3050240783331468
+beat_regularity,Old-Time / Historic,198,0.21020533120738377
+beat_regularity,Pop,160,0.20907055239861586
+beat_regularity,Rock,1247,0.17528582367527645
+onset_density,전체 (장르 평균 제거),3678,-0.21683615079004542
+onset_density,Blues,34,-0.2197015497310845
+onset_density,Classical,148,-0.44460547236436726
+onset_density,Electronic,839,-0.0800854838424486
+onset_density,Experimental,6,-0.46378000588467055
+onset_density,Folk,339,-0.3808239451410341
+onset_density,Hip-Hop,428,-0.24697541377324664
+onset_density,Instrumental,51,-0.32621505375822796
+onset_density,International,69,0.24974143189772435
+onset_density,Jazz,114,-0.1783855715697449
+onset_density,Old-Time / Historic,217,-0.6210210457931636
+onset_density,Pop,165,-0.059670813558373184
+onset_density,Rock,1268,-0.2614675679089513
+onset_strength_mean,전체 (장르 평균 제거),3678,0.5102346493414718
+onset_strength_mean,Blues,34,0.4569708059128985
+onset_strength_mean,Classical,148,0.21130144827285988
+onset_strength_mean,Electronic,839,0.5444838072869792
+onset_strength_mean,Experimental,6,0.6798686223159278
+onset_strength_mean,Folk,339,0.5086524985364665
+onset_strength_mean,Hip-Hop,428,0.5760077195435298
+onset_strength_mean,Instrumental,51,0.523260099627411
+onset_strength_mean,International,69,0.5711895147371706
+onset_strength_mean,Jazz,114,0.5831494860632043
+onset_strength_mean,Old-Time / Historic,217,0.5200593991501645
+onset_strength_mean,Pop,165,0.7070000880060479
+onset_strength_mean,Rock,1268,0.5954278386280805
+rms_mean,전체 (장르 평균 제거),3678,-0.030914371312955217
+rms_mean,Blues,34,0.059732916978944776
+rms_mean,Classical,148,0.08865510181428451
+rms_mean,Electronic,839,0.019730307964646653
+rms_mean,Experimental,6,0.011157051262508435
+rms_mean,Folk,339,-0.0750549436324134
+rms_mean,Hip-Hop,428,-0.07636502789174708
+rms_mean,Instrumental,51,-0.19816798271915645
+rms_mean,International,69,0.20533386280857305
+rms_mean,Jazz,114,-0.1264082507641373
+rms_mean,Old-Time / Historic,217,0.13475957663028906
+rms_mean,Pop,165,-0.24491230921584783
+rms_mean,Rock,1268,-0.025711607344803666
+rms_std,전체 (장르 평균 제거),3678,0.2590549357530813
+rms_std,Blues,34,0.12414019774850354
+rms_std,Classical,148,0.25755675317017873
+rms_std,Electronic,839,0.3434095597870206
+rms_std,Experimental,6,0.43712972828773666
+rms_std,Folk,339,0.20287800394444616
+rms_std,Hip-Hop,428,0.27670872675075864
+rms_std,Instrumental,51,-0.04769344315277687
+rms_std,International,69,0.31367571675394884
+rms_std,Jazz,114,0.0909638091772758
+rms_std,Old-Time / Historic,217,-0.0008168329235190212
+rms_std,Pop,165,0.0853054503606622
+rms_std,Rock,1268,0.2842834201728665
+low_band_power_ratio,전체 (장르 평균 제거),3678,0.25314329714077577
+low_band_power_ratio,Blues,34,-0.15636975904776698
+low_band_power_ratio,Classical,148,-0.049548300766246584
+low_band_power_ratio,Electronic,839,0.32405233229582875
+low_band_power_ratio,Experimental,6,-0.31672581491729646
+low_band_power_ratio,Folk,339,0.3224099572175252
+low_band_power_ratio,Hip-Hop,428,0.4281028289108319
+low_band_power_ratio,Instrumental,51,0.06745087589604601
+low_band_power_ratio,International,69,0.33470741878779586
+low_band_power_ratio,Jazz,114,-0.0045284914730874095
+low_band_power_ratio,Old-Time / Historic,217,0.30312353279040266
+low_band_power_ratio,Pop,165,0.26698001983225794
+low_band_power_ratio,Rock,1268,0.16989394985756795
+spectral_centroid_mean,전체 (장르 평균 제거),3678,-0.12817369709581286
+spectral_centroid_mean,Blues,34,0.08021409806408969
+spectral_centroid_mean,Classical,148,-0.20898065463250998
+spectral_centroid_mean,Electronic,839,-0.05558933294201878
+spectral_centroid_mean,Experimental,6,-0.33970192384988396
+spectral_centroid_mean,Folk,339,-0.10198707206372033
+spectral_centroid_mean,Hip-Hop,428,-0.1992894230741053
+spectral_centroid_mean,Instrumental,51,-0.12415722406453741
+spectral_centroid_mean,International,69,-0.1634028010427113
+spectral_centroid_mean,Jazz,114,-0.17904900551895214
+spectral_centroid_mean,Old-Time / Historic,217,-0.21510787914812654
+spectral_centroid_mean,Pop,165,-0.03120948815748645
+spectral_centroid_mean,Rock,1268,-0.1768436620429037
+spectral_bandwidth_mean,전체 (장르 평균 제거),3678,-0.06815885886568418
+spectral_bandwidth_mean,Blues,34,-0.022039731041178873
+spectral_bandwidth_mean,Classical,148,-0.27694079319807285
+spectral_bandwidth_mean,Electronic,839,-0.026804543805068342
+spectral_bandwidth_mean,Experimental,6,-0.484213134161535
+spectral_bandwidth_mean,Folk,339,0.2026788049483588
+spectral_bandwidth_mean,Hip-Hop,428,-0.13990160059744225
+spectral_bandwidth_mean,Instrumental,51,-0.1507927970086737
+spectral_bandwidth_mean,International,69,0.028772102372522743
+spectral_bandwidth_mean,Jazz,114,-0.14909989940096843
+spectral_bandwidth_mean,Old-Time / Historic,217,0.022362473299822095
+spectral_bandwidth_mean,Pop,165,0.004934939079948853
+spectral_bandwidth_mean,Rock,1268,-0.14079047773059242
+spectral_rolloff_mean,전체 (장르 평균 제거),3678,-0.13092959342487323
+spectral_rolloff_mean,Blues,34,0.05203583537506887
+spectral_rolloff_mean,Classical,148,-0.24518039070535058
+spectral_rolloff_mean,Electronic,839,-0.0497018995230149
+spectral_rolloff_mean,Experimental,6,-0.1717100452259296
+spectral_rolloff_mean,Folk,339,-0.04291774700408817
+spectral_rolloff_mean,Hip-Hop,428,-0.18102985626261958
+spectral_rolloff_mean,Instrumental,51,-0.17851656427293183
+spectral_rolloff_mean,International,69,-0.15381187540020197
+spectral_rolloff_mean,Jazz,114,-0.20442998311168772
+spectral_rolloff_mean,Old-Time / Historic,217,-0.16012168438764157
+spectral_rolloff_mean,Pop,165,-0.09358995453923595
+spectral_rolloff_mean,Rock,1268,-0.19422845493628846
+zero_crossing_rate_mean,전체 (장르 평균 제거),3678,-0.14385614046911305
+zero_crossing_rate_mean,Blues,34,0.041543675627148474
+zero_crossing_rate_mean,Classical,148,-0.24555625220583438
+zero_crossing_rate_mean,Electronic,839,-0.08359511441230398
+zero_crossing_rate_mean,Experimental,6,-0.4713589699468084
+zero_crossing_rate_mean,Folk,339,-0.009214494342749745
+zero_crossing_rate_mean,Hip-Hop,428,-0.22387595170588614
+zero_crossing_rate_mean,Instrumental,51,-0.18514185836548983
+zero_crossing_rate_mean,International,69,-0.14787130265414772
+zero_crossing_rate_mean,Jazz,114,-0.19654135254778382
+zero_crossing_rate_mean,Old-Time / Historic,217,-0.21004962656801446
+zero_crossing_rate_mean,Pop,165,-0.07251642301602587
+zero_crossing_rate_mean,Rock,1268,-0.19244988587040532
+spectral_flatness_mean,전체 (장르 평균 제거),3678,-0.012735649445706964
+spectral_flatness_mean,Blues,34,-0.03673461499964044
+spectral_flatness_mean,Classical,148,-0.1324459583494595
+spectral_flatness_mean,Electronic,839,0.02991512134764798
+spectral_flatness_mean,Experimental,6,-0.5695686856537746
+spectral_flatness_mean,Folk,339,0.3200109799573132
+spectral_flatness_mean,Hip-Hop,428,-0.04089036215337663
+spectral_flatness_mean,Instrumental,51,0.18382266241342848
+spectral_flatness_mean,International,69,0.05641339467607261
+spectral_flatness_mean,Jazz,114,-0.16464129477643868
+spectral_flatness_mean,Old-Time / Historic,217,0.025002100344265334
+spectral_flatness_mean,Pop,165,0.08078773929547123
+spectral_flatness_mean,Rock,1268,-0.08389239083501548
+mfcc2_mean,전체 (장르 평균 제거),3678,0.006795685792319677
+mfcc2_mean,Blues,34,0.10005355430889595
+mfcc2_mean,Classical,148,0.29499388401980126
+mfcc2_mean,Electronic,839,-0.04830213017159962
+mfcc2_mean,Experimental,6,0.6302355294065128
+mfcc2_mean,Folk,339,-0.2729144335136717
+mfcc2_mean,Hip-Hop,428,0.08510986428237144
+mfcc2_mean,Instrumental,51,-0.039034104330718654
+mfcc2_mean,International,69,-0.031389824653010816
+mfcc2_mean,Jazz,114,0.06724780562517088
+mfcc2_mean,Old-Time / Historic,217,0.00039206066572931023
+mfcc2_mean,Pop,165,-0.10756390680789098
+mfcc2_mean,Rock,1268,0.07690167504095623
+percussive_energy_ratio,전체 (장르 평균 제거),3678,0.2603606304887089
+percussive_energy_ratio,Blues,34,0.22735156232893117
+percussive_energy_ratio,Classical,148,0.0919665539591776
+percussive_energy_ratio,Electronic,839,0.3684135936035373
+percussive_energy_ratio,Experimental,6,0.7802058445283279
+percussive_energy_ratio,Folk,339,0.4137746592141522
+percussive_energy_ratio,Hip-Hop,428,0.20341651295382412
+percussive_energy_ratio,Instrumental,51,0.3250975053126069
+percussive_energy_ratio,International,69,0.24400605422362692
+percussive_energy_ratio,Jazz,114,0.11574456505761657
+percussive_energy_ratio,Old-Time / Historic,217,0.32937860943330244
+percussive_energy_ratio,Pop,165,0.41702793994321824
+percussive_energy_ratio,Rock,1268,0.13635420969926343
+beat_clarity,전체 (장르 평균 제거),3678,0.34578913798071825
+beat_clarity,Blues,34,0.10840827388267302
+beat_clarity,Classical,148,0.30013262280993946
+beat_clarity,Electronic,839,0.3134112306618535
+beat_clarity,Experimental,6,0.21186690974965505
+beat_clarity,Folk,339,0.4611591926002337
+beat_clarity,Hip-Hop,428,0.43757240244227674
+beat_clarity,Instrumental,51,0.4565510742790418
+beat_clarity,International,69,0.2835915122623753
+beat_clarity,Jazz,114,0.47302386579605316
+beat_clarity,Old-Time / Historic,217,0.3182503662557508
+beat_clarity,Pop,165,0.36147940565660625
+beat_clarity,Rock,1268,0.30847990624203553

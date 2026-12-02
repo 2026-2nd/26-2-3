@@ -1,0 +1,18 @@
+﻿figure,title,csv
+01_missing,Train에서 어느 변수가 측정되지 않았는가,data_quality
+02_boxplots,관측 범위와 IQR 바깥의 곡,train_plot_values;descriptive_statistics
+03_danceability,Danceability 분포와 0.50의 위치,target_histogram;target_kde;target_ecdf
+04_distributions,15개 음향 특성의 스케일과 분포,feature_histograms
+05_pearson,Danceability와의 선형 관계,pearson_correlation
+06_correlation_methods,선형 상관과 순위 상관 비교,spearman_correlation
+07_feature_correlations,어떤 특성이 같은 정보를 공유하는가,feature_correlations
+08_local_trends,Danceability와 개별 특성의 관계 · 국소 선형 추세,train_plot_values;local_linear_trends
+09_bin_heatmap,Danceability 구간별 평균과 표본의 분포,danceability_bin_analysis;target_histogram
+10_bin_trends,측정 가능한 구간의 리듬 특성 · 평균과 95% 구간,danceability_bin_analysis
+11_change_points,기울기가 달라지는 위치는 특성마다 다른가,change_point_results
+12_gmm,혼합 성분 수와 추정 밀도,gmm_comparison;gmm_density;target_histogram
+13_pca,15개 특성의 주성분 공간과 설명 분산,pca_scores;pca_results
+14_genres,장르별 분포와 표본 규모,train_plot_values;genre_analysis
+15_bpm_groups,문헌의 템포 구간별 점수와 박자 특성,train_plot_values;bpm_groups
+16_thresholds,기준값이 바꾸는 후보 규모와 집단 간 차이,threshold_sensitivity;threshold_features
+17_threshold_genres,같은 기준값에서 장르별로 남는 곡의 비율 (%),threshold_genres

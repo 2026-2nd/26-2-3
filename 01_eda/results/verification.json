@@ -1,0 +1,140 @@
+{
+  "eda_topics": 15,
+  "executed_code_cells": 17,
+  "notebook_markdown_cells": 34,
+  "notebook_error_outputs": 0,
+  "train_tracks": 3678,
+  "figures": 17,
+  "figure_formats": [
+    "PNG",
+    "SVG"
+  ],
+  "output_csv_count": 41,
+  "rng_seed": 42,
+  "pearson_and_bin_bootstrap": 500,
+  "change_point_bootstrap": 300,
+  "verified": [
+    "원본 해시와 기존 Train ID",
+    "Notebook v4.5 스키마와 전체 코드 셀 실행",
+    "IPython 실행 이미지 데이터 디코딩",
+    "기준별 원점수 통과 수와 BPM 분모",
+    "IQR 및 기술통계 검산",
+    "절점 격자 전체를 독립 최소제곱 적합으로 재검산",
+    "상관행렬 고윳값과 PCA 설명 분산 대조",
+    "3성분 GMM 쌍별 중첩 적분 대조",
+    "17개 PNG 해상도와 벡터 SVG 구문",
+    "보고서 내부 링크와 그림 근거 CSV"
+  ],
+  "png_dimensions": [
+    {
+      "file": "01_missing.png",
+      "width": 2490,
+      "height": 1560,
+      "dpi": 300
+    },
+    {
+      "file": "02_boxplots.png",
+      "width": 3900,
+      "height": 2400,
+      "dpi": 300
+    },
+    {
+      "file": "03_danceability.png",
+      "width": 3300,
+      "height": 1200,
+      "dpi": 300
+    },
+    {
+      "file": "04_distributions.png",
+      "width": 3600,
+      "height": 3300,
+      "dpi": 300
+    },
+    {
+      "file": "05_pearson.png",
+      "width": 2640,
+      "height": 1620,
+      "dpi": 300
+    },
+    {
+      "file": "06_correlation_methods.png",
+      "width": 1500,
+      "height": 2040,
+      "dpi": 300
+    },
+    {
+      "file": "07_feature_correlations.png",
+      "width": 2700,
+      "height": 2250,
+      "dpi": 300
+    },
+    {
+      "file": "08_local_trends.png",
+      "width": 3840,
+      "height": 3720,
+      "dpi": 300
+    },
+    {
+      "file": "09_bin_heatmap.png",
+      "width": 3600,
+      "height": 2220,
+      "dpi": 300
+    },
+    {
+      "file": "10_bin_trends.png",
+      "width": 3000,
+      "height": 1800,
+      "dpi": 300
+    },
+    {
+      "file": "11_change_points.png",
+      "width": 2700,
+      "height": 1350,
+      "dpi": 300
+    },
+    {
+      "file": "12_gmm.png",
+      "width": 3300,
+      "height": 1200,
+      "dpi": 300
+    },
+    {
+      "file": "13_pca.png",
+      "width": 3360,
+      "height": 1440,
+      "dpi": 300
+    },
+    {
+      "file": "14_genres.png",
+      "width": 3000,
+      "height": 1800,
+      "dpi": 300
+    },
+    {
+      "file": "15_bpm_groups.png",
+      "width": 3660,
+      "height": 1470,
+      "dpi": 300
+    },
+    {
+      "file": "16_thresholds.png",
+      "width": 3540,
+      "height": 1410,
+      "dpi": 300
+    },
+    {
+      "file": "17_threshold_genres.png",
+      "width": 3240,
+      "height": 1740,
+      "dpi": 300
+    }
+  ],
+  "platform_note": "Linux Python 3.12에서 실행. Windows/Python 3.10은 설치 안내와 구문 호환 점검.",
+  "archive_replay": {
+    "all_code_cells_executed_from_serialized_notebook_in_extracted_copy": 17,
+    "result_csv_match": 41,
+    "png_pixel_match": 17,
+    "schema_validation": "nbformat validate passed",
+    "archive_crc_and_extracted_bytes": "passed"
+  }
+}

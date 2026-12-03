@@ -1,0 +1,49 @@
+{
+  "status": "completed",
+  "task": "S-rule weak-label binary prediction",
+  "model_architecture": "BeginnerCNN_16_32_64_s2",
+  "model_parameters": 23361,
+  "n_train": 782,
+  "n_validation": 117,
+  "n_test_metadata_only": 0,
+  "class_counts_train": {
+    "X": 521,
+    "O": 261
+  },
+  "epochs_executed": 19,
+  "best_epoch": 14,
+  "best_validation": {
+    "n": 117,
+    "threshold": 0.5,
+    "accuracy": 0.6837606837606838,
+    "balanced_accuracy": 0.6693009118541033,
+    "macro_f1": 0.6698695950583391,
+    "recall_X": 0.7428571428571429,
+    "recall_O": 0.5957446808510638,
+    "precision_X": 0.7323943661971831,
+    "precision_O": 0.6086956521739131,
+    "confusion_matrix_true_rows_X_O_predicted_columns_X_O": [
+      [
+        52,
+        18
+      ],
+      [
+        19,
+        28
+      ]
+    ],
+    "weighted_bce_loss": 0.8914137793402387
+  },
+  "selection": "highest validation macro F1; tie -> lowest weighted BCE loss; threshold fixed 0.5",
+  "test_evaluated": false,
+  "human_difficulty_validated": false,
+  "label_provenance": {
+    "rule_version": "three_feature_equalweight_ecdf_clip30_v1",
+    "label_version": "beginner_binary_clip30_v1",
+    "reference_sha256": "d07a21dd019b3b8373108fea2ac2c0b3282ff9d7c8d3cf83946ce7bafca8d6c7"
+  },
+  "input_shape": [
+    128,
+    1288
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "checked_on": "2026-12-03",
+  "preprocessing_sha256": "62a48da0988a6834b4dcafb925e16ead679a4931f2c9268c57a497e3c6c7c855",
+  "example_selection": "Train partition and CC0 metadata; two different artists. No target labels or performance used to select examples.",
+  "meaning": "Extraction illustrations only. These are not examples of O vs X.",
+  "metadata_sha256": "dae4226f7e6799122a6a65c694e01991978ea8e7c865067f84e7daf3389a7d8e",
+  "examples": [
+    {
+      "source_sha256": "286c954da29343bf324f116c4f0ae49a00f2ceacdf13bf99ba10498d4f0a9c9b",
+      "pcm_sha256": "19cdc5abca26d55dcbeac3b47824f0da4348c1fa4c660acc1fe25204a27c44e6",
+      "source_kind": "fma_clip",
+      "source_duration_seconds": null,
+      "offset_seconds": 0.0,
+      "decoded_samples": 661500,
+      "decoded_seconds": 30.0,
+      "padded_samples": 0,
+      "mean_power": 0.020608313366379718,
+      "peak_absolute": 1.0516636371612549,
+      "decoded_sample_rate": 22050,
+      "decoded_channels": 1,
+      "pcm_hash_scope": "selected_segment_unpadded_mono_float32le",
+      "expected_pcm_sha256": "19cdc5abca26d55dcbeac3b47824f0da4348c1fa4c660acc1fe25204a27c44e6",
+      "pcm_matches_eda": true,
+      "track_id": 20090,
+      "artist_id": 5340,
+      "license": "CC0 1.0 Universal",
+      "archive_member": "fma_medium/020/020090.mp3",
+      "tensor_shape": [
+        128,
+        1288
+      ],
+      "preprocessing_sha256": "62a48da0988a6834b4dcafb925e16ead679a4931f2c9268c57a497e3c6c7c855",
+      "split": "train",
+      "source_url": "https://os.unil.cloud.switch.ch/fma/fma_medium.zip",
+      "license_source": "EDA_Analysis/input/track_metadata.csv",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "source_sha256": "393f2e24bfcdad3d4ff26e4e7d99cfa58d0cf51508f735b6b7f4755e3b7d6196",
+      "pcm_sha256": "e011512873db32fac9beb09f4fbaf7344d9c319db5c751d7a75385f709dbe654",
+      "source_kind": "fma_clip",
+      "source_duration_seconds": null,
+      "offset_seconds": 0.0,
+      "decoded_samples": 661500,
+      "decoded_seconds": 30.0,
+      "padded_samples": 0,
+      "mean_power": 0.08494991826818739,
+      "peak_absolute": 1.1174366474151611,
+      "decoded_sample_rate": 22050,
+      "decoded_channels": 1,
+      "pcm_hash_scope": "selected_segment_unpadded_mono_float32le",
+      "expected_pcm_sha256": "e011512873db32fac9beb09f4fbaf7344d9c319db5c751d7a75385f709dbe654",
+      "pcm_matches_eda": true,
+      "track_id": 115761,
+      "artist_id": 19691,
+      "license": "CC0 1.0 Universal",
+      "archive_member": "fma_medium/115/115761.mp3",
+      "tensor_shape": [
+        128,
+        1288
+      ],
+      "preprocessing_sha256": "62a48da0988a6834b4dcafb925e16ead679a4931f2c9268c57a497e3c6c7c855",
+      "split": "train",
+      "source_url": "https://os.unil.cloud.switch.ch/fma/fma_medium.zip",
+      "license_source": "EDA_Analysis/input/track_metadata.csv",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}

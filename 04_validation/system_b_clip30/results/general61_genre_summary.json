@@ -1,0 +1,118 @@
+{
+  "experiment": "System B frozen CNN/GRU/MLP predictions on 61 songs",
+  "genre_source": "System A private reviewer-supplied mapping",
+  "genre_status": "provisional: 11/61 genre assignments unconfirmed",
+  "data_basis": "System B frozen predictions on original Mac PCM; matched by MP3 SHA-256, not identical System A PCM",
+  "original_mp3_sha_matches": 61,
+  "a_b_clip_start_matches": 61,
+  "a_pcm_reproduced_in_docker": 61,
+  "a_b_mac_pcm_sha_matches": 0,
+  "input_pcm_equivalence_for_paired_model_comparison": false,
+  "system_a_decoding": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "genre_counts": {
+    "dance": 25,
+    "hiphop_rnb": 15,
+    "ballad": 21
+  },
+  "genre_unconfirmed_total": 11,
+  "threshold": 0.5,
+  "no_ground_truth": true,
+  "results": {
+    "dance": {
+      "label": "Dance (K-pop)",
+      "n": 25,
+      "n_genre_confirmed": 21,
+      "n_genre_unconfirmed": 4,
+      "by_model": {
+        "cnn": {
+          "O": 15,
+          "X": 10,
+          "O_ratio": 0.6,
+          "confirmed_only_O": 12,
+          "confirmed_only_X": 9,
+          "confirmed_only_O_ratio": 0.571429
+        },
+        "gru": {
+          "O": 9,
+          "X": 16,
+          "O_ratio": 0.36,
+          "confirmed_only_O": 9,
+          "confirmed_only_X": 12,
+          "confirmed_only_O_ratio": 0.428571
+        },
+        "mlp": {
+          "O": 12,
+          "X": 13,
+          "O_ratio": 0.48,
+          "confirmed_only_O": 11,
+          "confirmed_only_X": 10,
+          "confirmed_only_O_ratio": 0.52381
+        }
+      }
+    },
+    "hiphop_rnb": {
+      "label": "Hip-hop / R&B",
+      "n": 15,
+      "n_genre_confirmed": 12,
+      "n_genre_unconfirmed": 3,
+      "by_model": {
+        "cnn": {
+          "O": 11,
+          "X": 4,
+          "O_ratio": 0.733333,
+          "confirmed_only_O": 9,
+          "confirmed_only_X": 3,
+          "confirmed_only_O_ratio": 0.75
+        },
+        "gru": {
+          "O": 7,
+          "X": 8,
+          "O_ratio": 0.466667,
+          "confirmed_only_O": 6,
+          "confirmed_only_X": 6,
+          "confirmed_only_O_ratio": 0.5
+        },
+        "mlp": {
+          "O": 6,
+          "X": 9,
+          "O_ratio": 0.4,
+          "confirmed_only_O": 6,
+          "confirmed_only_X": 6,
+          "confirmed_only_O_ratio": 0.5
+        }
+      }
+    },
+    "ballad": {
+      "label": "Ballad",
+      "n": 21,
+      "n_genre_confirmed": 17,
+      "n_genre_unconfirmed": 4,
+      "by_model": {
+        "cnn": {
+          "O": 1,
+          "X": 20,
+          "O_ratio": 0.047619,
+          "confirmed_only_O": 0,
+          "confirmed_only_X": 17,
+          "confirmed_only_O_ratio": 0.0
+        },
+        "gru": {
+          "O": 7,
+          "X": 14,
+          "O_ratio": 0.333333,
+          "confirmed_only_O": 7,
+          "confirmed_only_X": 10,
+          "confirmed_only_O_ratio": 0.411765
+        },
+        "mlp": {
+          "O": 8,
+          "X": 13,
+          "O_ratio": 0.380952,
+          "confirmed_only_O": 6,
+          "confirmed_only_X": 11,
+          "confirmed_only_O_ratio": 0.352941
+        }
+      }
+    }
+  }
+}

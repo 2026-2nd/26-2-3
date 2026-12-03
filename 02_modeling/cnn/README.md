@@ -1,7 +1,7 @@
 # CNN — 30초 S 규칙 라벨 적용 (독립 비교 모델)
 
-* 작업 브랜치: `feat/v2-cnn`, PR base: `research-v2`.
-* **이번 패키지는 30초 기준 라벨로 CNN을 재학습하기 위한 실행 코드**다. 앞서 보고한 기존 전곡-S CNN Validation 수치(70.9%)나 checkpoint는 이 버전의 결과가 아니다. **이번 라벨로 실제 학습·검증을 완료했다고 주장하지 않는다.**
+* 작업 브랜치: `feat/v2-cnn-modeling`, PR base: `research-v2`.
+* **이번 패키지는 30초 기준 라벨로 CNN을 재학습하기 위한 실행 코드**다. 앞서 보고한 기존 전곡-S CNN Validation 수치(70.9%)나 checkpoint는 이 버전의 결과가 아니다. **새 30초 S 라벨로 실제 CNN 재학습과 Validation 평가를 완료했다.** Train 782곡, Validation 117곡, 최적 epoch 14, Accuracy 0.6838, Macro F1 0.6699이며 독립 Test는 평가하지 않았다.
 * 기존 CNN 모델 구조 (`BeginnerCNN_16_32_64_s2`), log-mel 방식 (`1×128×1288`) 및 아티스트 고정 분할은 유지한다. `label_from_s_rule.py`(옛 전곡 라벨 생성)는 30초 모델 실행 경로에서 제거했다.
 * 정답: `clip30` S 규칙 (`three_feature_equalweight_ecdf_clip30_v1`), `beginner_binary`: O=1, X=0. 보류는 제외. **RF/XGB 출력은 CNN 학습 라벨에 사용하지 않는다.**
 * 30초 팀 내부 입력의 901곡 중 O 308, X 591, 보류 2 (학습 가능 899). 분할별 집계는 실행 시 확인하며, Test를 추가 생성하지 않는다.
@@ -31,9 +31,9 @@ python 02_modeling/cnn/train.py --index local_only/clip30/spectrogram_run/index.
 기존 스펙트로그램 예시 및 신호 처리 정의는 `docs/SPECTROGRAM_METHOD.md`와 `figures/`를 참고한다. 예시 그림은 기존 버전의 공개 가능한 CC0 원음에서 생성했으며 **새 라벨의 분류 성능 그림은 아니다.**
 
 
-## 이 커밋 전 준비 패키지 (2026-12-03)
+## 30초 S 라벨 재학습 결과 (2026-12-03)
 
-이 폴더의 코드/그림은 재학습 실행 전 구성이다. 새 30초 라벨로 **학습이 성공한 경우에만** `docs/CLIP30_TRAINING_RESULTS.md`, `docs/clip30_training_summary.json`, `figures/clip30_learning_curve.png`를 생성하여 추가한다.
+새 30초 라벨로 CNN 재학습 및 내부 Validation 평가를 완료했다. 집계 결과는 `docs/CLIP30_TRAINING_RESULTS.md`, `docs/clip30_training_summary.json`, 학습 곡선은 `figures/clip30_learning_curve.png`에 기록했다. 기존 전체 음원 S 라벨을 사용한 CNN의 과거 Accuracy 70.9%와 이번 68.4%는 라벨 정의가 달라 직접적인 성능 우열 비교가 불가능하다.
 
 공개하는 `figures/fma_train_logmel_examples.png`는 앞서 검증된 **실제 CC0 FMA 음원에 대한 스펙트로그램 예시**이고, 이 버전의 CNN 분류 성능을 나타내지는 않는다.
 

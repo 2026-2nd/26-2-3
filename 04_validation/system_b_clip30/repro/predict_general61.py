@@ -16,7 +16,7 @@ BASE = ROOT / "02_modeling/cnn/local_only/clip30"
 INDEX = BASE / "general61_spectrogram_run/index.csv"
 CNN = BASE / "general61_cnn_prediction_v1/predictions.csv"
 TRAIN = BASE / "gru_mlp_experiment_v1"
-SOURCE = ROOT.parent / "team3_gru_mlp_experiment_20261203/run_experiment.py"
+SOURCE = Path(__file__).resolve().parent / "run_experiment.py"
 OUT = BASE / "general61_three_model_comparison_v1"
 
 def read_csv(path):

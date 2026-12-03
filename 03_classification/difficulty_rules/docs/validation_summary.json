@@ -1,0 +1,108 @@
+{
+  "validation_date_kst": "2026-12-03",
+  "kind": "synthetic_audio_implementation_validation",
+  "unit_tests": {
+    "count": 11,
+    "passed": 11,
+    "skipped": 0,
+    "exit_code": 0,
+    "runtime_seconds": 14.947,
+    "command": "python -m unittest discover -s 03_classification/difficulty_rules/tests -v"
+  },
+  "original_comparison": {
+    "scope": "synthetic PCM only; no real music, training or difficulty validation",
+    "candidate_sha256": "392648b36437ffcdaf95f8a7cab826db67e8207a446ed77462cfce11e4545e8a",
+    "oracle_sha256": "6259ebec20353958f5cdf4ec7f5005ae154d1d87d44aff9c74560aa59be18e69",
+    "fixtures": {
+      "pulse120_30s": {
+        "pcm_sha256": "b7bfa447f5053d1cf61394612cb2dc9b85e28a8c9ff5cad1bb1acc45967a93b7",
+        "actual": {
+          "track_id": "",
+          "tempo_bpm": 119.69504000701824,
+          "pulse_clarity": 0.9306991616883327,
+          "onbeat_support_deficit": 0.0,
+          "status": "ok",
+          "grid_status": "hold",
+          "grid_reason": "fewer_than_97_beat_marks",
+          "reason": "",
+          "detected_bpm": 117.45383522727273,
+          "n_beats": 58,
+          "duration_seconds": 30.0,
+          "pcm_sha256": "b7bfa447f5053d1cf61394612cb2dc9b85e28a8c9ff5cad1bb1acc45967a93b7",
+          "feature_protocol": "legacy_full_audio",
+          "extractor_version": "legacy_full_audio_three_features_v1"
+        },
+        "absolute_difference": {
+          "tempo_bpm": 0.0,
+          "pulse_clarity": 0.0,
+          "onbeat_support_deficit": 0.0
+        },
+        "grid_status_and_counts_identical": true
+      },
+      "pulse120_100s": {
+        "pcm_sha256": "56ed054563bbade93ba1069e446377141908a4712e8599f9ef2c79d7f60c5e42",
+        "actual": {
+          "track_id": "",
+          "tempo_bpm": 119.6980723845579,
+          "pulse_clarity": 0.9586519955263888,
+          "onbeat_support_deficit": 0.0,
+          "status": "ok",
+          "grid_status": "ok",
+          "grid_reason": "",
+          "reason": "",
+          "detected_bpm": 117.45383522727273,
+          "n_beats": 199,
+          "duration_seconds": 100.0,
+          "pcm_sha256": "56ed054563bbade93ba1069e446377141908a4712e8599f9ef2c79d7f60c5e42",
+          "feature_protocol": "legacy_full_audio",
+          "extractor_version": "legacy_full_audio_three_features_v1"
+        },
+        "absolute_difference": {
+          "tempo_bpm": 0.0,
+          "pulse_clarity": 0.0,
+          "onbeat_support_deficit": 0.0
+        },
+        "grid_status_and_counts_identical": true
+      },
+      "noise30s": {
+        "pcm_sha256": "b7761305932e218703a8bc9cac22a775a62efab38b2ab9f1ab04b1ee009434cf",
+        "actual": {
+          "track_id": "",
+          "tempo_bpm": null,
+          "pulse_clarity": 0.07550674685667615,
+          "onbeat_support_deficit": 0.06528597529311886,
+          "status": "ok",
+          "grid_status": "hold",
+          "grid_reason": "fewer_than_97_beat_marks",
+          "reason": "missing_tempo_bpm",
+          "detected_bpm": 123.046875,
+          "n_beats": 63,
+          "duration_seconds": 30.0,
+          "pcm_sha256": "b7761305932e218703a8bc9cac22a775a62efab38b2ab9f1ab04b1ee009434cf",
+          "feature_protocol": "legacy_full_audio",
+          "extractor_version": "legacy_full_audio_three_features_v1"
+        },
+        "absolute_difference": {
+          "tempo_bpm": null,
+          "pulse_clarity": 0.0,
+          "onbeat_support_deficit": 0.0
+        },
+        "grid_status_and_counts_identical": true
+      }
+    },
+    "no_global_librosa_patch_leak": true
+  },
+  "scope": {
+    "real_music_reextraction": false,
+    "model_training": false,
+    "model_inference": false,
+    "difficulty_labeling": false,
+    "human_validation": false,
+    "windows_execution": false
+  },
+  "tested_code_sha256": {
+    "feature_extraction.py": "392648b36437ffcdaf95f8a7cab826db67e8207a446ed77462cfce11e4545e8a",
+    "extract_features.py": "1d1efb68138681fc72e0f0e398e572750e348c522e7a2ec9d8812dc92c521f79",
+    "tests/test_extraction.py": "1a1581d8f21ec3753598f6b91b62e336075af4a1050e802011be137107e62f35"
+  }
+}

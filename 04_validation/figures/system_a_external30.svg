@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348">
+<rect width="760" height="348" rx="14" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#182739">
+<text x="26" y="39" font-size="22" font-weight="bold">System A | external 30-song evaluation</text>
+<text x="26" y="64" font-size="13" fill="#536579">Collection-label agreement, not validated human dance difficulty</text>
+<text x="26" y="117" font-size="14">Beginner cohort</text>
+<rect x="190" y="96" width="280" height="32" fill="#157F72"/>
+<text x="330.0" y="117" text-anchor="middle" fill="white" font-size="14" font-weight="bold">8</text>
+<rect x="470" y="96" width="175" height="32" fill="#C76D55"/>
+<text x="557.5" y="117" text-anchor="middle" fill="white" font-size="14" font-weight="bold">5</text>
+<rect x="645" y="96" width="70" height="32" fill="#718096"/>
+<text x="680.0" y="117" text-anchor="middle" fill="white" font-size="14" font-weight="bold">2</text>
+<text x="26" y="182" font-size="14">Advanced cohort</text>
+<rect x="190" y="161" width="210" height="32" fill="#157F72"/>
+<text x="295.0" y="182" text-anchor="middle" fill="white" font-size="14" font-weight="bold">6</text>
+<rect x="400" y="161" width="140" height="32" fill="#C76D55"/>
+<text x="470.0" y="182" text-anchor="middle" fill="white" font-size="14" font-weight="bold">4</text>
+<rect x="540" y="161" width="175" height="32" fill="#718096"/>
+<text x="627.5" y="182" text-anchor="middle" fill="white" font-size="14" font-weight="bold">5</text>
+<rect x="26" y="218" width="13" height="13" rx="2" fill="#157F72"/>
+<text x="45" y="229" font-size="12">Agreement</text>
+<rect x="164" y="218" width="13" height="13" rx="2" fill="#C76D55"/>
+<text x="183" y="229" font-size="12">Disagreement</text>
+<rect x="314" y="218" width="13" height="13" rx="2" fill="#718096"/>
+<text x="333" y="229" font-size="12">Not selected</text>
+<rect x="460" y="218" width="13" height="13" rx="2" fill="#B6923C"/>
+<text x="479" y="229" font-size="12">Hold</text>
+<line x1="26" x2="734" y1="251" y2="251" stroke="#DCE3E8"/>
+<text x="26" y="278" font-size="14" font-weight="bold">Overall agreement: 46.67% (14/30)</text>
+<text x="26" y="300" font-size="14">Coverage: 76.67% (23/30) | Labeled-only accuracy: 60.87%</text>
+<text x="26" y="325" font-size="12" fill="#536579">Abstentions are not classified as X. Selection cohort, not an independent final test.</text>
+</g></svg>

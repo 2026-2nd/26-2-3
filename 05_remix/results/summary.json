@@ -1,0 +1,73 @@
+{
+  "run": "remix_clip30_v1",
+  "boundary": 39.89769820971866,
+  "grid": {
+    "tempo_rate": [
+      1.0,
+      0.95,
+      0.9,
+      0.85,
+      0.8
+    ],
+    "kick_db": [
+      "none",
+      -18.0,
+      -12.0,
+      -6.0
+    ],
+    "perc_gain": [
+      1.0,
+      1.5,
+      2.0
+    ]
+  },
+  "candidates": {
+    "A": {
+      "original": {
+        "pred_RandomForest": 0.7415592497017129,
+        "pred_XGBoost": 0.7261618375778198,
+        "tempo_bpm": 113.51383466604777,
+        "pulse_clarity": 0.6003643350362933,
+        "onbeat_support_deficit": 0.15164564965512392,
+        "difficulty_score": 40.153452685421996,
+        "binary_beginner": "X",
+        "decision_status": "labeled"
+      },
+      "n_variants": 60,
+      "n_success": 48,
+      "n_stage1_fail": 0,
+      "n_hold": 0,
+      "selected": {
+        "tempo_rate": 0.95,
+        "kick_db": "none",
+        "perc_gain": 1.0,
+        "pred_RandomForest": 0.6210784310318354,
+        "pred_XGBoost": 0.6344022154808044,
+        "tempo_bpm": 107.98909278767538,
+        "pulse_clarity": 0.6497522934950022,
+        "onbeat_support_deficit": 0.16133565976362865,
+        "difficulty_score": 37.468030690537084,
+        "binary_beginner": "O"
+      },
+      "result": "초급화 성공"
+    },
+    "B": {
+      "original": {
+        "pred_RandomForest": 0.6431009799211077,
+        "pred_XGBoost": 0.6517471075057983,
+        "tempo_bpm": 98.8289901846814,
+        "pulse_clarity": 0.3767387771329031,
+        "onbeat_support_deficit": 0.1920567825091229,
+        "difficulty_score": 54.092071611253196,
+        "binary_beginner": "X",
+        "decision_status": "labeled"
+      },
+      "n_variants": 60,
+      "n_success": 0,
+      "n_stage1_fail": 21,
+      "n_hold": 0,
+      "selected": null,
+      "result": "이 범위에서는 초급화 실패"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "run": "remix_clip30_v1",
+  "created_kst": "2026-12-03T15:48:04+09:00",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "librosa": "0.11.0",
+    "numba": "0.62.1",
+    "llvmlite": "0.45.1",
+    "scikit-learn": "1.8.0",
+    "xgboost-cpu": "3.1.3",
+    "pandas": "2.2.3"
+  },
+  "model_sha256": {
+    "RandomForest": "405a602d2244f26fd4ff44a32c298589617b86583472c2d616d4a08fcd2409ef",
+    "XGBoost": "9fceedc944b60b045368fad425be84be14b2ab250e192046492d662073ee3a8a"
+  },
+  "reference_30s_sha256": "d07a21dd019b3b8373108fea2ac2c0b3282ff9d7c8d3cf83946ce7bafca8d6c7",
+  "elapsed_sec": 167.8,
+  "inputs": [
+    {
+      "candidate": "A",
+      "license": "Attribution-NonCommercial-ShareAlike 3.0 International"
+    },
+    {
+      "candidate": "B",
+      "license": "Attribution-NonCommercial-ShareAlike"
+    }
+  ]
+}

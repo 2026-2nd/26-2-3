@@ -1,0 +1,31 @@
+{
+  "system_id": "system_a_rf_xgb_s_clip30_v1",
+  "n_total": 61,
+  "not_selected": 20,
+  "hold": 0,
+  "n_labeled": 41,
+  "coverage_labeled": 0.6721,
+  "O": 17,
+  "X": 24,
+  "same_pcm_labeled": 41,
+  "median_S_labeled": 47.57,
+  "median_tempo_bpm_labeled": 121.4,
+  "tempo_octave_suspect": {
+    "rule": "검출 템포 < 70 또는 > 155 BPM",
+    "n": 9,
+    "O": 3,
+    "X": 6,
+    "track_ids": [
+      "V02",
+      "V06",
+      "V10",
+      "V27",
+      "V31",
+      "V35",
+      "V44",
+      "V53",
+      "V57"
+    ]
+  },
+  "note": "정답 없는 사전 판정. 미선별은 X가 아니다. 템포 오검출 의심은 표시만 하고 판정을 바꾸지 않았다."
+}

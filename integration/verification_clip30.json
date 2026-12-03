@@ -1,0 +1,101 @@
+{
+  "scope": "frozen artifact parity and integration software verification; no OOF application or external 30-song evaluation",
+  "basis_commit": "931c1d77d0b312500cba163a12428a96c9aa4005",
+  "system_id": "system_a_rf_xgb_s_clip30_v1",
+  "label_version": "beginner_binary_clip30_v1",
+  "source_hash_matches": 14,
+  "unit_tests": {
+    "legacy_passed": 9,
+    "clip30_passed": 12,
+    "failed": 0,
+    "kind": "mocked/synthetic"
+  },
+  "model_parity": {
+    "rows": 783,
+    "models": {
+      "RandomForest": {
+        "max_absolute_prediction_difference": 4.440892098500626e-16,
+        "threshold_decision_disagreements": 0
+      },
+      "XGBoost": {
+        "max_absolute_prediction_difference": 2.973403934181107e-08,
+        "threshold_decision_disagreements": 0
+      }
+    },
+    "tolerance": 1e-06,
+    "check": "saved_FMA_test_prediction_parity",
+    "retrained": false
+  },
+  "scoring_replay": {
+    "teamshare_file_hashes_matched": 8,
+    "reference_rows": 782,
+    "train_rows": 782,
+    "supplied_feature_rows": 901,
+    "counts": {
+      "O": 308,
+      "X": 591,
+      "hold": 2
+    },
+    "label_or_status_mismatches": 0,
+    "max_absolute_s_difference": 0.0,
+    "reextracted_audio": false,
+    "oof_applied": false
+  },
+  "smoke": {
+    "real_music_tracks": 3,
+    "decision_counts": {
+      "labeled_X": 2,
+      "not_selected": 1
+    },
+    "same_pcm_selected": 2,
+    "error_case_tracks": 2,
+    "error_cases_held": 2,
+    "byte_sha256_overlap_with_30_original_mp3": 0,
+    "overlap_limitation": "byte hash only, not audio fingerprint",
+    "cli_exit_code_with_intentional_holds": 2,
+    "clip_mode_same_pcm": {
+      "same_pcm": true,
+      "same_s_score": true,
+      "same_label": true,
+      "same_beat_count": true,
+      "prediction_absolute_differences": {
+        "pred_RandomForest": 1.1102230246251565e-16,
+        "pred_XGBoost": 0.0
+      },
+      "tolerance": 1e-12,
+      "scope": "same decoded central PCM saved losslessly as float WAV and re-run through clip mode; not an independent music test"
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.1.3",
+      "joblib": "1.5.3",
+      "librosa": "0.11.0",
+      "numba": "0.65.1",
+      "llvmlite": "0.47.0",
+      "soundfile": "0.13.1"
+    },
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "model_sha256": {
+    "RandomForest": "405a602d2244f26fd4ff44a32c298589617b86583472c2d616d4a08fcd2409ef",
+    "XGBoost": "9fceedc944b60b045368fad425be84be14b2ab250e192046492d662073ee3a8a"
+  },
+  "reference_sha256": "d07a21dd019b3b8373108fea2ac2c0b3282ff9d7c8d3cf83946ce7bafca8d6c7",
+  "config_sha256": "77b51ee87bd0dd468bd7c3c344381700d82b8a4f9902dea38355c0b7e53a1498",
+  "calibration_sha256": "775170a9af64ab68ec3db36d17c0789e3492972e2fde3758683191f1ed3d566e",
+  "contract_sha256": "3c21ed1b3633ae391e0214df048e4552833051ca990c4eb68424f9646812f243",
+  "integration_code_sha256": "3350330b016e06fb98229c955c52998d345d288b1ce78f4ee3794c5ee1735160",
+  "limitations": [
+    "Linux Python 3.13.5 only; Windows/Python 3.12 not tested",
+    "numba and llvmlite differ from PR #10 pins; saved feature scoring replay is not full extraction parity",
+    "no OOF 2270-song application, no evaluation 30, no CNN comparison, no audience validation, no REMIX",
+    "no re-training or re-calibration"
+  ]
+}

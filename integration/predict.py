@@ -114,11 +114,26 @@ def stage1_features(y: np.ndarray):
                       "stage1_pcm_sha256": hashlib.sha256(clip.astype("<f4", copy=False).tobytes()).hexdigest()}
 
 
+def model_package_version(name):
+    """Check the actual XGBoost import, not its distribution name.
+
+    Both xgboost-cpu and xgboost expose the xgboost Python module.
+    """
+    if name == "xgboost":
+        import xgboost
+        return xgboost.__version__
+    return metadata.version(name)
+
+
 def load_models(model_dir: Path):
     """Only deserialize the two trusted, hash-pinned team artifacts."""
     for name, expected in CONTRACT["model_package_versions"].items():
-        if metadata.version(name) != expected:
-            raise ValueError(f"{name} version must be {expected}; use the pinned environment")
+        try:
+            actual = model_package_version(name)
+        except ImportError as exc:
+            raise ValueError(f"{name} is unavailable; use the pinned environment") from exc
+        if actual != expected:
+            raise ValueError(f"{name} version must be {expected}; found {actual}; use the pinned environment")
     paths = {n: model_dir / CONTRACT["models"][n]["filename"] for n in MODEL_NAMES}
     for n, path in paths.items():
         if sha256(path) != CONTRACT["models"][n]["sha256"]:
@@ -206,9 +221,15 @@ def package_versions():
     result = {}
     for name in ("numpy", "scipy", "pandas", "scikit-learn", "xgboost", "joblib", "librosa", "numba", "llvmlite", "soundfile"):
         try:
-            result[name] = metadata.version(name)
-        except metadata.PackageNotFoundError:
+            result[name] = model_package_version(name)
+        except ImportError:
             result[name] = None
+    # Keep the runtime module version separate from the installed wheel name.
+    for distribution in ("xgboost", "xgboost-cpu"):
+        try:
+            result[f"distribution:{distribution}"] = metadata.version(distribution)
+        except metadata.PackageNotFoundError:
+            result[f"distribution:{distribution}"] = None
     return result
 
 

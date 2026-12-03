@@ -1,0 +1,14 @@
+# Local-only source data and per-track outputs; never force-add.
+/input/
+/reference/NotoSansKR-Regular.ttf
+/reference/OFL.txt
+/results/train_plot_values.csv
+/results/pca_scores.csv
+/results/target_ecdf.csv
+/figures/SVG/
+/figures/PNG/02_*.png
+/figures/PNG/03_*.png
+/figures/PNG/08_*.png
+/figures/PNG/13_*.png
+/figures/PNG/14_*.png
+/figures/PNG/15_*.png

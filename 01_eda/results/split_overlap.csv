@@ -1,0 +1,10 @@
+﻿key,split_a,split_b,shared
+track_id,train,validation,0
+track_id,train,test,0
+track_id,validation,test,0
+artist_id,train,validation,0
+artist_id,train,test,0
+artist_id,validation,test,0
+pcm_sha256,train,validation,0
+pcm_sha256,train,test,0
+pcm_sha256,validation,test,0

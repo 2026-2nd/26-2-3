@@ -1,0 +1,23 @@
+{
+  "system_id": "system_a_rf_xgb_s_v1",
+  "research_v2_base": "863be75c46517e0880024bcf9ea3b55b707b7bc0",
+  "model_run": "rf_xgb_fixed050_v1",
+  "models": {
+    "RandomForest": {"filename": "RandomForest_final.joblib", "sha256": "405a602d2244f26fd4ff44a32c298589617b86583472c2d616d4a08fcd2409ef"},
+    "XGBoost": {"filename": "XGBoost_final.joblib", "sha256": "9fceedc944b60b045368fad425be84be14b2ab250e192046492d662073ee3a8a"}
+  },
+  "model_package_versions": {"scikit-learn": "1.8.0", "xgboost": "3.1.3"},
+  "audio": {"sample_rate": 22050, "channels": 1, "minimum_seconds": 25, "stage1_maximum_seconds": 30, "stage1_window": "decoded_pcm_integer_center: max(0,floor(duration_seconds/2)-15)", "stage2_window": "legacy_full_audio"},
+  "features_15": ["tempo_bpm", "beat_regularity", "onset_density", "onset_strength_mean", "rms_mean", "rms_std", "low_band_power_ratio", "spectral_centroid_mean", "spectral_bandwidth_mean", "spectral_rolloff_mean", "zero_crossing_rate_mean", "spectral_flatness_mean", "mfcc2_mean", "percussive_energy_ratio", "beat_clarity"],
+  "missing_flags": {"tempo_missing": "tempo_bpm", "regularity_missing": "beat_regularity"},
+  "stage1": {"operator": ">", "threshold": 0.5, "combination": "AND", "clip_predictions": false},
+  "stage2": {"rule_version": "three_feature_equalweight_ecdf_v1", "reference_rows": 801, "reference_sha256": "e1f04a0215f04a53518c54d8f53d0d0f8f578330868b62afa79b43c0926dcd01", "config_sha256": "90aabb168c3e8522a95a5682c8cdb764239c457b905c670a06a654c2315cdc1b", "beginner_upper": 40.31072270772645, "minimum_detected_beats": 97},
+  "source_git_blobs": {
+    "src/extract_features_15.py": "1e7419ee46db8f5111a7991f72a685fb352bab0f",
+    "data/original/data/pipeline/extract_features.py": "21426ef7c9eab9be99ac15bd0999f075f46958a5",
+    "02_modeling/regression/train_rf_xgb_fixed050.py": "611419141666d0153c2e5b6b4a895e6020b304e0",
+    "03_classification/difficulty_rules/feature_extraction.py": "28a5b02d027cc11fd84f7dc35239094be8ffa0be",
+    "03_classification/difficulty_rules/difficulty_scoring.py": "0ded6ebf00252d83afea4a72edb04b8865dec434",
+    "03_classification/difficulty_rules/specification/rule_config.json": "38155ca284514e26e858e63a99a594a360c10342"
+  }
+}

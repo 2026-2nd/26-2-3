@@ -1,0 +1,98 @@
+{
+  "verified_date_kst": "2026-12-03",
+  "repository": "2026-2nd/26-2-3",
+  "branch": "feat/v2-difficulty-rules",
+  "reviewed_head_before_addition": "b218ae913d39752666c895969d0053b3a0e68b5f",
+  "python": "3.12.16",
+  "platform_family": "Linux",
+  "scoring_unittest": {
+    "passed": 18,
+    "fixture_kind": "synthetic; production loader success is checked separately"
+  },
+  "mac_preparation_helper_unittest": {
+    "passed": 13,
+    "fixture_kind": "temporary real Git repos; ls-remote mocked; no macOS or live remote writes"
+  },
+  "historical_calculation_parity": {
+    "verification_kind": "historical_saved_input_calculation_parity_only",
+    "passed": true,
+    "reference_rows": 801,
+    "saved_rows": 100,
+    "reference_sha256": "e1f04a0215f04a53518c54d8f53d0d0f8f578330868b62afa79b43c0926dcd01",
+    "saved_result_sha256": "f7b6a18f218e8b4a3477332e8c367df106e8dbd5afd567dd6e7b87cae66093a9",
+    "reference_and_saved_id_overlap": 0,
+    "max_absolute_errors": {
+      "difficulty_score": 0.0,
+      "tempo_percentile": 0.0,
+      "clarity_burden_percentile": 0.0,
+      "deficit_percentile": 0.0
+    },
+    "numeric_tolerance": 1e-12,
+    "binary_label_mismatches": 0,
+    "original_three_class_counts": {
+      "초급": 30,
+      "중급": 36,
+      "고급": 34
+    },
+    "binary_counts": {
+      "초급": 30,
+      "초급X": 70
+    },
+    "scorer_version": "frozen_s_binary_execution_v1",
+    "rule_version": "three_feature_equalweight_ecdf_v1",
+    "calibration_version": "v2_100_demo_801_reference",
+    "label_version": "beginner_binary_v1",
+    "python": "3.12.16",
+    "not_performed": [
+      "model_training",
+      "model_inference",
+      "audio_extraction",
+      "stage1_selection_validation",
+      "human_difficulty_validation"
+    ]
+  },
+  "production_cli_with_real_frozen_reference": {
+    "prediction_source": "seven explicitly fictional example rows; not trained model output",
+    "output_rows": 7,
+    "decision_counts": {
+      "labeled": 2,
+      "not_selected": 1,
+      "hold": 4
+    },
+    "labels": {
+      "초급": 1,
+      "초급X": 1
+    },
+    "preserved_prediction_rows_order_and_original_cells": true,
+    "missing_feature_rows": 1,
+    "unused_feature_rows": 1,
+    "unlabeled_score_and_label_fields_blank": true,
+    "actual_exit_code": 2,
+    "expected_exit_code": 2
+  },
+  "python39_syntax_check": true,
+  "unchanged_files_sha256": {
+    "feature_extraction.py": "392648b36437ffcdaf95f8a7cab826db67e8207a446ed77462cfce11e4545e8a",
+    "extract_features.py": "1d1efb68138681fc72e0f0e398e572750e348c522e7a2ec9d8812dc92c521f79",
+    "requirements-extraction.txt": "0a946c84bc3070c3a512802bcf5d1435e40762f4b26705f9f5a108517e5e81d1",
+    "tests/test_extraction.py": "1a1581d8f21ec3753598f6b91b62e336075af4a1050e802011be137107e62f35",
+    "specification/rule_config.json": "90aabb168c3e8522a95a5682c8cdb764239c457b905c670a06a654c2315cdc1b"
+  },
+  "new_code_sha256": {
+    "difficulty_scoring.py": "df23d8605d21e44d65cdb8b9993dc7c923a32614f21b3ad62e1a8e55b2472fcd",
+    "classify_difficulty.py": "f176b73b6a29b521797905ca483ca55d99494ef6d6247e474186ab354f2c7e83",
+    "verify_saved_scores.py": "871dd61a76cfe4b0756404f3e98049037df3f4d1ca444125f0cf7dcd38ce7363",
+    "tests/test_scoring.py": "33197ffcf7627c2abd4153bad5f30c0ca7f8a8caf9f5131710d708610958b4eb"
+  },
+  "not_performed": [
+    "RF training/inference",
+    "XGBoost training/inference",
+    "CNN training/inference",
+    "new audio extraction",
+    "5258-song full-pipeline execution",
+    "human difficulty validation",
+    "macOS runtime execution",
+    "Python 3.9 runtime execution",
+    "Git commit/push/PR/merge"
+  ]
+}

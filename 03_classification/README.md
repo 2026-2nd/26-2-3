@@ -17,3 +17,7 @@
 이번 범위는 기준 이관·특성 추출 코드·합성 신호 구현 검증이다. RF·XGBoost·CNN 학습/추론, 실제 음악 전체 라벨링, 사람 난이도 검증 및 중지된 1,200곡 작업은 수행하지 않는다. 실행 방법과 검증 한계는 모듈 문서를 따른다.
 
 세 특성을 선택한 이유와 PDF·기존 회귀 결과의 연결은 [선택 근거](difficulty_rules/docs/FEATURE_SELECTION_RATIONALE.md)에 기록한다.
+
+## 고정 S 계산·이진 판정 실행 코드 — 2026-12-03 추가 보완
+
+기존 기준과 추출기에 [classify_difficulty.py](difficulty_rules/classify_difficulty.py)를 연결했다. 팀원의 기존 회귀 예측 CSV와 전체 음원 3특성 CSV를 `track_id`로 결합하여 고정 S 및 초급/초급X(O/X)를 출력한다. 참조 801곡·기존 수식·경계값은 그대로이며, 모델 학습/추론은 포함하지 않는다. [실행 및 입출력 계약](difficulty_rules/docs/SCORING.md) · [추가 검증 범위](difficulty_rules/docs/SCORING_VALIDATION.md).

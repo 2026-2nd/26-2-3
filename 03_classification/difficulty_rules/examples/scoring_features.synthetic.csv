@@ -1,0 +1,8 @@
+track_id,tempo_bpm,pulse_clarity,onbeat_support_deficit,status,grid_status,grid_reason,reason,feature_protocol
+demo_beginner,60,1,0,ok,ok,,,legacy_full_audio
+demo_not_beginner,200,0,1,ok,ok,,,legacy_full_audio
+demo_not_selected,120,0.3,0.2,ok,ok,,,legacy_full_audio
+demo_quality_hold,120,0.3,0.2,ok,hold,insufficient_beats,,legacy_full_audio
+demo_missing_prediction,120,0.3,0.2,ok,ok,,,legacy_full_audio
+demo_wrong_protocol,120,0.3,0.2,ok,ok,,,synthetic_incompatible_protocol
+demo_unused_feature,120,0.3,0.2,ok,ok,,,legacy_full_audio

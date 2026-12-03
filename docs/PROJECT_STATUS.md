@@ -37,3 +37,11 @@
 - 기존 15특성·아티스트 분할·모델 입력·기존 실험 결과는 변경하지 않는다. 곡별 데이터와 고정 참조표는 로컬 공급하며 공개 저장소에 포함하지 않는다.
 
 2026-12-03 패키지 갱신: EDA PR #6 병합 후 research-v2의 `683b7324873f76fe6acd69bbae96a174cbe77d8e`를 기준으로 확인했다. [특성 선택 근거](../03_classification/difficulty_rules/docs/FEATURE_SELECTION_RATIONALE.md)를 추가하며 S·추출 코드는 유지한다. 기존 11개 테스트는 Linux에서 수행한 검증이며 Mac 실행 검증으로 표현하지 않는다.
+
+## Research V2: S 실행 코드 추가 보완 — 2026-12-03
+
+PR #7의 기존 head `b218ae913d39752666c895969d0053b3a0e68b5f`를 기준으로 `difficulty_scoring.py`, `classify_difficulty.py`를 추가하는 패키지를 준비했다. 기존 추출기와 기준 JSON은 변경하지 않았다. 고정 801곡 참조를 확인하고 기존 회귀 예측 CSV를 `track_id`로 결합해 S 및 초급/초급X(O/X)를 출력한다. 보류·미선별은 빈 라벨로 남긴다.
+
+추가 구현 검증: 새 계산기 unittest 18개 통과, 적용 도구 unittest 13개 통과(원격 조회 mock). 원래 100곡 저장 입력의 S 최대 절대차 0.0, 기존 등급의 이진 매핑 불일치 0/100. 이는 기존 계산 재현이며 모델 성능 평가가 아니다. 실제 5,258곡 전체 연결·새 모델 학습·원음 재추출·사람 난이도·Mac 실행은 미검증이다. [S 실행 안내](../03_classification/difficulty_rules/docs/SCORING.md) · [상세 검증](../03_classification/difficulty_rules/docs/SCORING_VALIDATION.md).
+
+Git 커밋·Push·PR 상태는 실제 원격 기록을 따른다. 이 패키지를 준비하면서 새 원격 커밋·PR·Merge를 수행하지 않았다.

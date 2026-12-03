@@ -1,0 +1,8 @@
+track_id,pred_RandomForest,pred_XGBoost,top_both
+demo_beginner,0.70,0.80,True
+demo_not_beginner,0.70,0.80,True
+demo_not_selected,0.50,0.90,False
+demo_quality_hold,0.70,0.80,True
+demo_missing_feature,0.70,0.80,True
+demo_missing_prediction,,0.80,
+demo_wrong_protocol,0.70,0.80,True

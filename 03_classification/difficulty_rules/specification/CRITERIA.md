@@ -114,7 +114,7 @@ e1f04a0215f04a53518c54d8f53d0d0f8f578330868b62afa79b43c0926dcd01
 
 팀원 공유용에는 이 고정 참조표를 원본 바이트 그대로 포함했다. **기준표는 S 계산에 필요한 참조 분포이며, 모델 학습 결과나 예측 결과표가 아니다.** 소수점 정밀도가 바뀌지 않도록 Excel에서 재저장하거나 임의로 반올림하지 않는다.
 
-GitHub용에는 문서와 설정만 포함한다. 팀원은 공유용의 `local_only/reference_801.csv`를 로컬에서 사용한다. 참조표를 공개 저장소에 포함하려면 별도로 공개·재배포 범위를 확인해야 한다.
+GitHub용에는 문서·설정·추출 및 계산 실행 코드를 포함한다. 고정 참조표는 제외하며, 팀원은 공유용의 `local_only/reference_801.csv`를 로컬에서 사용한다. 참조표를 공개 저장소에 포함하려면 별도로 공개·재배포 범위를 확인해야 한다.
 
 ## 7. 해석과 향후 학습
 
@@ -126,8 +126,8 @@ GitHub용에는 문서와 설정만 포함한다. 팀원은 공유용의 `local_
 
 ## 8. 구현 연결과 원본 근거
 
-이번 기준은 `03_classification/difficulty_rules/specification/`에 둔다. 특성 추출 코드는 상위 폴더의 `extract_features.py`, 설명은 [FEATURE_EXTRACTION.md](../docs/FEATURE_EXTRACTION.md)에 있다. 추출기는 세 특성을 출력하며 S 계산·라벨링·모델 학습은 팀원 파이프라인에서 별도로 수행한다.
+이번 기준은 `03_classification/difficulty_rules/specification/`에 둔다. 특성 추출 코드는 상위 폴더의 `extract_features.py`, 설명은 [FEATURE_EXTRACTION.md](../docs/FEATURE_EXTRACTION.md)에 있다. 2026-12-03 추가 보완으로 `difficulty_scoring.py`와 `classify_difficulty.py`가 S 계산 및 이진 라벨링을 수행한다. 입출력·실행 방법은 [SCORING.md](../docs/SCORING.md)를 따른다. 모델 학습/추론은 여전히 팀원 파이프라인의 별도 단계다.
 
-고정 참조표는 팀 내부 공유본에서 `local_only/reference_801.csv`로 공급한다. 공개 저장소에는 문서와 설정만 포함한다. 원본 CSV의 해시와 기준값은 유지했다.
+고정 참조표는 팀 내부 공유본에서 `local_only/reference_801.csv`로 공급한다. 공개 저장소에는 코드·문서·설정·가상 검증 예시를 포함한다. 참조 CSV와 실제 곡별 결과는 로컬로 보관하며, 원본 CSV 해시와 기준값을 유지한다.
 
 이 문서는 직전 기준 전달본의 세 특성, S 공식, 고정 참조, 경계, 이진 라벨, 1차 선별, 보류 정책을 보존한다. 원본 특성 출처는 `onbeat_support_results.zip/fma_support/model_data.csv`, 규칙 출처는 `poc100_numeric_v2/run_poc_100.py`와 `run_metadata.json`이다. 이번 추출기 구현 검증을 과거 전체 연구의 재현이나 새로운 모델 성능으로 해석하지 않는다.

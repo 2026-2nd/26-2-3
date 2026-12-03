@@ -1,0 +1,4 @@
+# 05_remix 실행 환경: integration/requirements-clip30.txt (PR #11)와 같은 고정 버전
+#   = 02_modeling/regression/requirements.txt + 03_classification/difficulty_rules/clip30/requirements.txt
+# 검증 실행: Python 3.12 (Linux). FFmpeg는 별도 설치 (PATH)
+-r ../integration/requirements-clip30.txt

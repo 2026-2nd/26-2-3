@@ -1,0 +1,5 @@
+﻿candidate,role,variant,exp_pred_RandomForest,sys_pred_RandomForest,exp_pred_XGBoost,sys_pred_XGBoost,exp_S,sys_S,exp_label,sys_label,sys_decision_status,sys_same_pcm,match
+A,original,t1.00_none_g1.0,0.7415592497,0.7415592497,0.7261618376,0.7261618376,40.15345269,40.15345269,X,X,labeled,True,True
+A,selected,t0.95_none_g1.0,0.621078431,0.621078431,0.6344022155,0.6344022155,37.46803069,37.46803069,O,O,labeled,True,True
+B,original,t1.00_none_g1.0,0.6431009799,0.6431009799,0.6517471075,0.6517471075,54.09207161,54.09207161,X,X,labeled,True,True
+B,best_failed,t0.95_k6_g1.0,0.5524935619,0.5524935619,0.5847117305,0.5847117305,42.83887468,42.83887468,X,X,labeled,True,True

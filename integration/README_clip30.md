@@ -59,3 +59,7 @@ python integration/verify_regression.py --eda-zip "C:\path\EDA_Analysis.zip" --m
 ```
 
 미수행: 최신 OOF 선별 2,270곡의 전수 적용, FMA 다운로드, CNN 비교, 선정용 30곡 평가, 청중 실험, REMIX, 시스템 선정. 901곡 재계산 수치는 초급 음악의 실제 정확도가 아니다. Issue #9의 전체 완료 여부는 후속 검토·실험에 따라 결정한다.
+
+## PR #11 리뷰 반영
+
+[설치 버전 검사 호환성 수정 및 검증 기록](MODEL_PACKAGE_COMPATIBILITY.md). 기존 회귀 requirements의 xgboost-cpu를 사용하며, 같은 버전의 xgboost 배포판을 추가로 설치할 필요가 없다.

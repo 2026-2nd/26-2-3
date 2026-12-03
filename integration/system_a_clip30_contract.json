@@ -21,7 +21,7 @@
     "abnormal_gap_fraction_max": 0.04
   },
   "additional_source_git_blobs": {
-    "integration/predict.py": "a0dc0d7e04e0cb26f6b1fb3e3f61e1f7c7009e63",
+    "integration/predict.py": "ec9e249ee6b9564e542a4976db44442f9be6ff0b",
     "integration/system_a_contract.json": "3dd8eea04fb35a8717b40ea107f521203fbb87af",
     "integration/prepare_local_inputs.py": "b6f428bff8cd399c58e5113f296bf34705f342d4",
     "03_classification/difficulty_rules/clip30/features.py": "767c8ea90add2bd162572211d5e0255225895563",

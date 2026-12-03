@@ -11,6 +11,7 @@
 | A/B 곡별 PCM 대조 및 짝지은 비교 | 미완료 | 내부 곡별 예측 및 PCM 기록 필요 |
 | 최종 시스템 선정 | 미확정 | 비교 후 별도 결정 |
 | System A 일반 음악 61곡 사전 판정 | 실행 완료 (정답 없음) | [장르별 집계·해석](system_a_clip30/README.md) · [집계 JSON](system_a_clip30/results/general61_summary.json) |
+| System B 일반 음악 61곡 사전 예측 | CNN·GRU·MLP 동결 예측 완료 (정답 없음) | [결과](system_b_clip30/README.md) · [학습](system_b_clip30/MODEL_TRAINING_RECORD.md) · [환경](system_b_clip30/ENVIRONMENT.md) |
 | 일반 음악 5곡 청중 참여 | 미실행 | 동결 시스템 사전 판정과 청중 판단 비교 |
 
 System A의 전체 기준 집단 라벨 일치율은 14/30 (46.67%), 판정 가능률은 23/30 (76.67%), 판정 가능곡 정확도는 14/23 (60.87%)다. CNN 결과와 평가 범위가 다르므로 판정 가능곡 정확도를 곧바로 모델 간 우열로 해석하지 않는다.

@@ -1,0 +1,19 @@
+{
+  "protocol": "clip30_three_features_v1",
+  "extractor_version": "clip30_same_formulas_v1",
+  "min_seconds": 25,
+  "max_seconds": 30,
+  "min_beat_marks": 17,
+  "regular_fraction_min": 0.85,
+  "abnormal_gap_fraction_max": 0.04,
+  "rule_version": "three_feature_equalweight_ecdf_clip30_v1",
+  "label_version": "beginner_binary_clip30_v1",
+  "calibration_version": "clip30_train_reference_v1",
+  "quantile": 0.3333333333333333,
+  "stage1_threshold": 0.5,
+  "feature_columns": ["tempo_bpm", "pulse_clarity", "onbeat_support_deficit"],
+  "source_scope": {
+    "clip_max_seconds": 31,
+    "full_center": "max(0,floor(duration/2)-15)"
+  }
+}

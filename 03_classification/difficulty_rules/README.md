@@ -2,6 +2,8 @@
 
 초급/초급X 기준 명세, 세 음향 특성 추출기, 고정 S 계산 및 이진 판정 실행기를 제공한다. 기존 RF·XGBoost 예측 CSV를 입력으로 받아 규칙 라벨을 덧붙인다.
 
+> **30초 음원용 별도 버전:** [clip30/README.md](clip30/README.md)를 사용한다. 세 특성의 계산식과 동일 가중치 S는 유지하되 최소 박 수를 17개로 정하고, Train의 30초 특성으로 참조 분포와 초급 경계를 별도 교정·동결했다. 아래 내용과 기존 실행기는 `legacy_full_audio` 버전으로 보존한다. 두 버전의 참조·라벨·모델 결과를 섞지 않는다.
+
 | 내용 | 문서·코드 |
 |---|---|
 | 초급/초급X 기준 | [CRITERIA.md](specification/CRITERIA.md), [rule_config.json](specification/rule_config.json) |

@@ -1,0 +1,145 @@
+{
+  "scope": "versioned_30s_rule_calibration_and_technical_coverage_not_model_accuracy",
+  "basis_commit": "863be75c46517e0880024bcf9ea3b55b707b7bc0",
+  "integration_read_commit": "e5a5db8888d63cb53ba9cc27dc226d294aabfc5f",
+  "protocol": "clip30_three_features_v1",
+  "label_version": "beginner_binary_clip30_v1",
+  "sample": {
+    "input_audio": 901,
+    "available_by_split": {
+      "train": 784,
+      "validation": 117
+    },
+    "sample_selection": "previously_available_tracks_that_passed_legacy_full_audio_features_not_random_FMA_sample"
+  },
+  "coverage": {
+    "eligible_new": 899,
+    "hold": 2,
+    "coverage_fraction": 0.9977802441731409,
+    "eligible_legacy97_on_same_30s_pcm": 1,
+    "O": 308,
+    "X": 591,
+    "hold_reason": "missing_tempo_bpm"
+  },
+  "by_split": {
+    "train": {
+      "O": 261,
+      "X": 521,
+      "hold": 2
+    },
+    "validation": {
+      "X": 70,
+      "O": 47
+    },
+    "test": {}
+  },
+  "calibration": {
+    "reference_rows": 782,
+    "fit_split": "train",
+    "beginner_upper": 39.89769820971866,
+    "quantile": 0.3333333333333333,
+    "validation_rows_used": 0,
+    "test_rows_used": 0,
+    "reference_sha256": "d07a21dd019b3b8373108fea2ac2c0b3282ff9d7c8d3cf83946ce7bafca8d6c7",
+    "config_sha256": "77b51ee87bd0dd468bd7c3c344381700d82b8a4f9902dea38355c0b7e53a1498",
+    "calibration_sha256": "775170a9af64ab68ec3db36d17c0789e3492972e2fde3758683191f1ed3d566e"
+  },
+  "checks": {
+    "new_extraction_tests": 21,
+    "new_scoring_tests": 25,
+    "new_module_total": 46,
+    "new_module_seconds": 3.886,
+    "legacy_scoring_tests": 18,
+    "legacy_scoring_seconds": 0.133,
+    "upload_helper_tests": 10,
+    "total_tests_passed": 74,
+    "same_pcm_three_feature_formulas_bitwise_equal": true,
+    "pcm_matches_previous_cnn_inputs": 901,
+    "synthetic_stage1_real_reference_cli": {
+      "run_kind": "synthetic_prediction_contract_check_with_real_frozen_reference",
+      "model_training": false,
+      "model_inference": false,
+      "original_rows_preserved": true,
+      "bom": true,
+      "hold_null": true,
+      "strict_threshold": true,
+      "top_both_conflict_rejected": true,
+      "no_overwrite": true,
+      "counts": {
+        "input_rows": 6,
+        "decision_status": {
+          "labeled": 2,
+          "not_selected": 1,
+          "hold": 3
+        },
+        "decision_reason": {
+          "frozen_clip30_s_rule_applied": 2,
+          "stage1_not_selected": 1,
+          "conflicting_stage1_flag": 1,
+          "missing_or_nonfinite_prediction": 1,
+          "missing_feature_row": 1
+        },
+        "labels": {
+          "O": 1,
+          "X": 1
+        },
+        "selected_by_numeric_threshold": 4,
+        "labeled_among_selected": 2,
+        "hold_among_selected": 2,
+        "selected_hold_reasons": {
+          "conflicting_stage1_flag": 1,
+          "missing_feature_row": 1
+        },
+        "missing_feature_rows": 1
+      }
+    },
+    "legacy_files_byte_identical": {
+      "03_classification/difficulty_rules/feature_extraction.py": "392648b36437ffcdaf95f8a7cab826db67e8207a446ed77462cfce11e4545e8a",
+      "03_classification/difficulty_rules/extract_features.py": "1d1efb68138681fc72e0f0e398e572750e348c522e7a2ec9d8812dc92c521f79",
+      "03_classification/difficulty_rules/difficulty_scoring.py": "df23d8605d21e44d65cdb8b9993dc7c923a32614f21b3ad62e1a8e55b2472fcd",
+      "03_classification/difficulty_rules/classify_difficulty.py": "f176b73b6a29b521797905ca483ca55d99494ef6d6247e474186ab354f2c7e83",
+      "03_classification/difficulty_rules/specification/rule_config.json": "90aabb168c3e8522a95a5682c8cdb764239c457b905c670a06a654c2315cdc1b",
+      "03_classification/difficulty_rules/specification/CRITERIA.md": "5ee23298aa9d9eca7b21deac5e48d383492628732a393fc4591a4566e978aa9f"
+    }
+  },
+  "label_version_change": {
+    "comparable_tracks": 899,
+    "same": 754,
+    "different": 145,
+    "agreement_fraction": 0.8387096774193549,
+    "interpretation": "version sensitivity; not accuracy or human validation"
+  },
+  "actual_latest_2270_oof_application": {
+    "executed": false,
+    "reason": "current_rowwise_all_predictions_oof_csv_not_supplied_or_public",
+    "available_old_predictions_strict050_count": 2244,
+    "not_substituted": true
+  },
+  "model_training": false,
+  "model_inference": false,
+  "cnn_retraining": false,
+  "human_validation": false,
+  "new_remote_push": false,
+  "new_commit": null,
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "librosa": "0.11.0",
+      "numba": "0.62.1",
+      "llvmlite": "0.45.1",
+      "soundfile": "0.13.1"
+    },
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "required_librosa": "0.11.0"
+  },
+  "artifact_hashes": {
+    "features_901.csv": "9513f118621bbebc838a339db3dd178408c90210d39712763f46be53565930b8",
+    "labels_901.csv": "392053bfc5fc562d71673415bcb47ea395c72c89db89b555df3a0fa2d58f48f2",
+    "splits.csv": "bc260fe4c207e47bb89848a3dc2905c7d16dd977e33b809f363caaa4d21744c3"
+  },
+  "feature_extraction_started_at_utc": "2026-12-03T04:27:20.043867+00:00",
+  "feature_extraction_finished_at_utc": "2026-12-03T04:28:42.508087+00:00"
+}

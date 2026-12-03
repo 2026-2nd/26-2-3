@@ -1,0 +1,79 @@
+{
+  "artifact_type": "criteria_only_no_model_training_or_prediction",
+  "specification_version": "criteria_only_2026-12-03",
+  "rule_version": "three_feature_equalweight_ecdf_v1",
+  "calibration_version": "v2_100_demo_801_reference",
+  "label_version": "beginner_binary_v1",
+  "target": "audio_proxy_beginner_binary_not_human_difficulty",
+  "protocol": "legacy_full_audio",
+  "input_features": [
+    "tempo_bpm",
+    "pulse_clarity",
+    "onbeat_support_deficit"
+  ],
+  "required_quality_fields": {
+    "status": "ok",
+    "grid_status": "ok"
+  },
+  "reference": {
+    "path": "local_only/reference_801.csv",
+    "rows": 801,
+    "sha256": "e1f04a0215f04a53518c54d8f53d0d0f8f578330868b62afa79b43c0926dcd01",
+    "frozen": true,
+    "distribution_scope": "one ECDF per feature; same fixed 801 songs",
+    "distribution_is_not_refit_on_current_batch": true
+  },
+  "score": {
+    "range": [
+      0,
+      100
+    ],
+    "percentile": "100 * count(reference[f] <= x) / 801",
+    "ties_included": true,
+    "formula": "(P(tempo_bpm) + 100 - P(pulse_clarity) + P(onbeat_support_deficit)) / 3",
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "operation_order": "(P_tempo + 100 - P_pulse + P_deficit) / 3; preserve original left-to-right evaluation",
+    "use_unrounded_values": true
+  },
+  "classification": {
+    "labels": [
+      "초급",
+      "초급X"
+    ],
+    "beginner_upper": 40.31072270772645,
+    "beginner_condition": "S <= beginner_upper",
+    "not_beginner_condition": "S > beginner_upper",
+    "boundary_origin": "unchanged original reference801 score 1/3 linear quantile; other former tiers are collapsed to 초급X",
+    "compatibility_mapping": {
+      "초급": "O",
+      "초급X": "X"
+    }
+  },
+  "stage1": {
+    "target": "predicted Echo Nest Danceability from existing regression models",
+    "required_columns": [
+      "pred_RandomForest",
+      "pred_XGBoost"
+    ],
+    "condition": "pred_RandomForest > 0.50 and pred_XGBoost > 0.50",
+    "operator": "strict greater than",
+    "score_threshold": 0.5,
+    "recompute_median": false,
+    "is_class_probability_threshold": false
+  },
+  "status_handling": {
+    "not_selected": "Both regression predictions are available but stage1 condition fails; no difficulty label.",
+    "hold": "Required prediction/feature is missing or nonfinite, or status/grid_status is not exactly ok; no difficulty label.",
+    "null_labels_are_not_extra_classes": true,
+    "impute_missing_inputs_to_label": false
+  },
+  "new_tempo_gate": null,
+  "new_30_second_features_are_not_substitutes": true,
+  "model_training_included": false,
+  "model_inference_included": false,
+  "prediction_results_included": false
+}

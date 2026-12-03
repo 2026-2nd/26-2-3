@@ -1,0 +1,13 @@
+local_only/
+__pycache__/
+*.py[cod]
+.venv*/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.joblib
+*.pkl
+*.pt
+*.pth

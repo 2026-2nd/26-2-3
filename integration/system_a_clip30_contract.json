@@ -1,0 +1,33 @@
+{
+  "system_id": "system_a_rf_xgb_s_clip30_v1",
+  "basis_commit": "931c1d77d0b312500cba163a12428a96c9aa4005",
+  "legacy_system": "system_a_rf_xgb_s_v1",
+  "related_issue": 9,
+  "stage1_contract": "integration/system_a_contract.json",
+  "audio": {"sample_rate": 22050, "channels": 1, "min_seconds": 25, "max_seconds": 30, "clip_max_source_seconds": 31, "full_window": "max(0,floor(decoded_duration_seconds/2)-15)", "clip_window": "start_at_0", "require_identical_stage1_stage2_pcm": true},
+  "stage2": {
+    "feature_protocol": "clip30_three_features_v1",
+    "extractor_version": "clip30_same_formulas_v1",
+    "rule_version": "three_feature_equalweight_ecdf_clip30_v1",
+    "label_version": "beginner_binary_clip30_v1",
+    "calibration_version": "clip30_train_reference_v1",
+    "reference_rows": 782,
+    "reference_sha256": "d07a21dd019b3b8373108fea2ac2c0b3282ff9d7c8d3cf83946ce7bafca8d6c7",
+    "calibration_sha256": "775170a9af64ab68ec3db36d17c0789e3492972e2fde3758683191f1ed3d566e",
+    "config_sha256": "77b51ee87bd0dd468bd7c3c344381700d82b8a4f9902dea38355c0b7e53a1498",
+    "beginner_upper": 39.89769820971866,
+    "minimum_detected_beats": 17,
+    "regular_fraction_min": 0.85,
+    "abnormal_gap_fraction_max": 0.04
+  },
+  "additional_source_git_blobs": {
+    "integration/predict.py": "a0dc0d7e04e0cb26f6b1fb3e3f61e1f7c7009e63",
+    "integration/system_a_contract.json": "3dd8eea04fb35a8717b40ea107f521203fbb87af",
+    "integration/prepare_local_inputs.py": "b6f428bff8cd399c58e5113f296bf34705f342d4",
+    "03_classification/difficulty_rules/clip30/features.py": "767c8ea90add2bd162572211d5e0255225895563",
+    "03_classification/difficulty_rules/clip30/scoring.py": "5dbdfcc6505cd812dcff563506456193b0d022d2",
+    "03_classification/difficulty_rules/clip30/frozen_checks.py": "997f04b1f471ed134e5717feb6f7f3a80fbb815f",
+    "03_classification/difficulty_rules/clip30/config_30s.json": "6c6ab490f387142fb0878a12a7f0f45c05fdb9f7",
+    "03_classification/difficulty_rules/clip30/calibration_30s.json": "f063a3359a4c70a4f91824c85c704cc8421e3fef"
+  }
+}

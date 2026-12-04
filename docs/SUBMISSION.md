@@ -109,6 +109,10 @@ python run_all.py retrain-regression --eda-zip local_inputs/EDA_Analysis.zip --w
 
 [동결 목록](submission/frozen_manifest.json)은 #21 병합 기준의 기존 추적 파일 중 편집 대상으로 지정한 문서와 ignore 설정을 제외한 334개를 Git blob SHA-1으로 기록한다. 이는 Git 객체 동일성을 확인하는 목록이다. SHA-256 계약과 혼동하지 않는다. [검증 코드](../tools/verify_submission.py)는 실제 파일을 읽어 검사하고 하나라도 실패하면 비정상 종료한다. 파일명·ignore 점검은 전체 내용·라이선스·Git 전체 이력에 대한 법적 감사가 아니다.
 
+### 사전 검증 기록 (2026-12-04)
+
+[사전 검증 JSON](submission/preflight_audit.json)은 통합 이후 실제 수행한 원격 파일·상대경로 대조, 공개 집계의 독립 재계산 및 원래 회귀 입력 3개에 대한 Python 검증을 기록한다. 첨부 원본 FMA_LineDance_Project.zip의 데이터·split·metadata SHA-256이 최종 회귀 run_audit와 모두 일치했고, 실제 5,258행에서 아티스트 분할 간 중복이 0건이었다. 입력은 공개 Git에 추가하지 않았다. 이는 GitHub Actions 또는 전체 Python 검증기·노트북·모델 재학습을 실행한 증명이 아니다. 해당 실행 여부는 Actions 기록으로 별도 확인한다.
+
 ## 6. 현재 제외·제한된 연구
 
 - 2,270곡 전체 2차 판정은 최종 범위에서 제외하였다.

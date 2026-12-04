@@ -1,0 +1,116 @@
+{
+  "date_kst": "2026-12-04",
+  "research_base_commit": "b596e51dd5b05180ddd35dc9af9d3bbb3b901301",
+  "inspected_commit": "f007aa28f52bd5ae607e4dff6304b37851226f82",
+  "scope": "Preflight evidence collected before the final submission review. This is not a GitHub Actions run or a full rerun of the experiment.",
+  "remote_tree": {
+    "method": "GitHub Git tree blob identity compared against frozen manifest",
+    "protected_files": 334,
+    "matching_files": 334,
+    "mismatches": 0
+  },
+  "remote_document_links": {
+    "method": "Relative path targets in eight active documents checked against remote tree",
+    "checked": 188,
+    "missing": 0,
+    "external_urls_not_checked": true
+  },
+  "public_aggregate_crosscheck": {
+    "method": "Independent JavaScript recalculation from the existing public CSV/JSON files through GitHub connector; not the Python verifier execution",
+    "groups": {
+      "regression": {
+        "status": "PASS",
+        "test_rows": 783,
+        "best_saved_model": "XGBoost",
+        "mae": 0.0892,
+        "rmse": 0.1123,
+        "r2": 0.6592,
+        "oof_candidates": 2270,
+        "precision": 0.8277533039647577,
+        "recall": 0.7561368209255533
+      },
+      "clip30": {
+        "status": "PASS",
+        "eligible": 899,
+        "input": 901,
+        "reference_rows": 782,
+        "boundary": 39.89769820971866,
+        "scope": "Recorded contract consistency; no private reference refit or SHA-256 of private files"
+      },
+      "paired30": {
+        "status": "PASS",
+        "common": 23,
+        "a_correct": 14,
+        "cnn_correct": 8,
+        "exact_mcnemar_p": 0.0703125
+      },
+      "general61": {
+        "status": "PASS",
+        "a_O": 17,
+        "a_X": 24,
+        "a_not_selected": 20,
+        "cnn_O": 27,
+        "gru_O": 23,
+        "mlp_O": 26,
+        "pcm_matches": 0,
+        "unconfirmed_genre": 11
+      },
+      "remix120": {
+        "status": "PASS",
+        "A": {
+          "variants": 60,
+          "success": 48,
+          "stage1_fail": 0
+        },
+        "B": {
+          "variants": 60,
+          "success": 0,
+          "stage1_fail": 21
+        }
+      }
+    }
+  },
+  "local_raw_input_audit": {
+    "status": "PASS",
+    "method": "Actual Python ZIP member SHA-256, CSV track ID equality, unique metadata ID, fixed split row counts and artist-set intersection checks",
+    "source_archive": "FMA_LineDance_Project.zip",
+    "inputs_sha256": {
+      "dataset": "8fdebc2bfd2d596789cf43b89b671e17d498fcabb7a3a51d80d69a567c5cd6d3",
+      "splits": "bc260fe4c207e47bb89848a3dc2905c7d16dd977e33b809f363caaa4d21744c3",
+      "metadata": "dae4226f7e6799122a6a65c694e01991978ea8e7c865067f84e7daf3389a7d8e"
+    },
+    "matching_inputs": 3,
+    "split_rows": {
+      "train": 3678,
+      "validation": 797,
+      "test": 783
+    },
+    "artist_total": 1622,
+    "actual_artist_overlap": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "raw_inputs_uploaded": false
+  },
+  "remaining": {
+    "github_actions": {
+      "status": "NOT_OBSERVED",
+      "push_runs_at_inspected_commit": 0
+    },
+    "full_public_python_verifier": {
+      "status": "NOT_EXECUTED",
+      "reason": "GitHub clone unavailable from local execution container (DNS resolution failure)."
+    },
+    "notebook_execution": {
+      "status": "NOT_EXECUTED"
+    },
+    "module_unit_tests": {
+      "status": "NOT_EXECUTED_IN_THIS_PREFLIGHT"
+    },
+    "new_training": false,
+    "new_audio_inference": false,
+    "model_binary_replay": false,
+    "external_collection_permission_verified": false
+  }
+}

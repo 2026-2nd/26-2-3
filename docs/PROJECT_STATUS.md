@@ -45,3 +45,11 @@ PR #7의 기존 head `b218ae913d39752666c895969d0053b3a0e68b5f`를 기준으로 
 추가 구현 검증: 새 계산기 unittest 18개 통과, 적용 도구 unittest 13개 통과(원격 조회 mock). 원래 100곡 저장 입력의 S 최대 절대차 0.0, 기존 등급의 이진 매핑 불일치 0/100. 이는 기존 계산 재현이며 모델 성능 평가가 아니다. 실제 5,258곡 전체 연결·새 모델 학습·원음 재추출·사람 난이도·Mac 실행은 미검증이다. [S 실행 안내](../03_classification/difficulty_rules/docs/SCORING.md) · [상세 검증](../03_classification/difficulty_rules/docs/SCORING_VALIDATION.md).
 
 Git 커밋·Push·PR 상태는 실제 원격 기록을 따른다. 이 패키지를 준비하면서 새 원격 커밋·PR·Merge를 수행하지 않았다.
+
+## Research V2 — 동일 PCM 비교 및 최종 활용 시스템 선정 기록
+
+기준: PR #17 병합 후 `c2d8a2b5520f9bff6bb44d359dcee559f54d0bef`. PR #14(CNN)와 #15(System A)의 동결 예측, 내부 원본 MP3/PCM 대응표 및 원본 ZIP을 다시 확인하였다.
+
+- 30곡 원본 MP3 해시 및 분석 PCM 해시 일치 30/30, 전체 A 14/30 · CNN 11/30, 공통 판정 23곡 A 14/23 · CNN 8/23. 두 모델 모두 낮은 집단 라벨 일치율과 대리 정답의 한계가 있다. 정확 McNemar 양측 p=0.0703125.
+- 팀장은 System A를 최종 활용 시스템으로 선택하였다. CNN 직접 비교 및 GRU·MLP 보조 실험, 실패 사례를 보존한다. 새 학습/추론은 수행하지 않았으며 이번 작업은 기존 결과의 재집계와 선정 문서 추가이다. [결과 및 재현 코드](../04_validation/system_comparison/README.md).
+- 남은 작업: 팀원 PR 검토·병합, 최종 README/연구 이력 정리 및 Issue #9 종료, 청중 참여 실험, 최종 제출 브랜치 통합. PR #18 디자인 변경은 별도 검토하며 기존 코드와 모델을 옮기거나 수정하지 않는다.

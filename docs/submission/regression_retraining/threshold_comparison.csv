@@ -1,0 +1,5 @@
+﻿rule,original,retrained,equal
+> 0.50,2270,2270,True
+> 0.59,1366,1366,True
+> 0.60,1273,1273,True
+> 모델별 예측 중앙값,2514,2514,True

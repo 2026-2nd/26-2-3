@@ -215,6 +215,8 @@ flowchart TD
 
 [회귀 성능 원표](02_modeling/regression/results/test_metrics.csv) · [OOF 교차표](02_modeling/regression/results/oof_top_both_vs_true_top.csv) · [경계 민감도 원표](02_modeling/regression/results/threshold_sensitivity.csv) · [회귀 실험](02_modeling/regression/README.md)
 
+> **회귀 실제 재학습 검증 (2026-12-04):** 동일 코드·고정 입력으로 실제 재학습을 수행한 결과 공개 집계 파일 16개 및 공개 지표표 40개 항목(수치 38개, 공란 2개)이 일치했고 OOF 선별 수는 2,270곡으로 동일했습니다. 실행 환경 차이 및 곡별 Test 예측 파일 해시 불일치는 [재학습 검증 증빙](docs/submission/regression_retraining/README.md)에 명시했습니다. 기존 제출 결과와 동결 모델은 그대로 보존합니다.
+
 <p align="center"><img src="02_modeling/regression/figures/01_model_performance_test.png" alt="회귀 모델별 Test 성능 비교" width="85%"></p>
 <sub>회귀 비교: 동일한 고정 Test 783곡에서 저장된 모델 지표를 비교한 결과입니다.</sub>
 

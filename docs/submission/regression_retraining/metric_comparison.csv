@@ -1,0 +1,41 @@
+﻿table,model,n,metric,original,retrained,difference,equal_at_published_precision
+validation_metrics.csv,Median(기준선),797,MAE,0.1684,0.1684,0.0,True
+validation_metrics.csv,Median(기준선),797,RMSE,0.2021,0.2021,0.0,True
+validation_metrics.csv,Median(기준선),797,R2,-0.0709,-0.0709,0.0,True
+validation_metrics.csv,Median(기준선),797,Spearman,,,,True
+validation_metrics.csv,Ridge(선형 기준선),797,MAE,0.1025,0.1025,0.0,True
+validation_metrics.csv,Ridge(선형 기준선),797,RMSE,0.1277,0.1277,0.0,True
+validation_metrics.csv,Ridge(선형 기준선),797,R2,0.5723,0.5723,0.0,True
+validation_metrics.csv,Ridge(선형 기준선),797,Spearman,0.7692,0.7692,0.0,True
+validation_metrics.csv,RandomForest,797,MAE,0.0964,0.0964,0.0,True
+validation_metrics.csv,RandomForest,797,RMSE,0.1216,0.1216,0.0,True
+validation_metrics.csv,RandomForest,797,R2,0.6121,0.6121,0.0,True
+validation_metrics.csv,RandomForest,797,Spearman,0.7818,0.7818,0.0,True
+validation_metrics.csv,XGBoost,797,MAE,0.0933,0.0933,0.0,True
+validation_metrics.csv,XGBoost,797,RMSE,0.1191,0.1191,0.0,True
+validation_metrics.csv,XGBoost,797,R2,0.6281,0.6281,0.0,True
+validation_metrics.csv,XGBoost,797,Spearman,0.7892,0.7892,0.0,True
+test_metrics.csv,Median(기준선),783,MAE,0.1604,0.1604,0.0,True
+test_metrics.csv,Median(기준선),783,RMSE,0.1931,0.1931,0.0,True
+test_metrics.csv,Median(기준선),783,R2,-0.0081,-0.0081,0.0,True
+test_metrics.csv,Median(기준선),783,Spearman,,,,True
+test_metrics.csv,Ridge(선형 기준선),783,MAE,0.0985,0.0985,0.0,True
+test_metrics.csv,Ridge(선형 기준선),783,RMSE,0.1248,0.1248,0.0,True
+test_metrics.csv,Ridge(선형 기준선),783,R2,0.5794,0.5794,0.0,True
+test_metrics.csv,Ridge(선형 기준선),783,Spearman,0.8031,0.8031,0.0,True
+test_metrics.csv,RandomForest,783,MAE,0.0904,0.0904,0.0,True
+test_metrics.csv,RandomForest,783,RMSE,0.1131,0.1131,0.0,True
+test_metrics.csv,RandomForest,783,R2,0.6542,0.6542,0.0,True
+test_metrics.csv,RandomForest,783,Spearman,0.8057,0.8057,0.0,True
+test_metrics.csv,XGBoost,783,MAE,0.0892,0.0892,0.0,True
+test_metrics.csv,XGBoost,783,RMSE,0.1123,0.1123,0.0,True
+test_metrics.csv,XGBoost,783,R2,0.6592,0.6592,0.0,True
+test_metrics.csv,XGBoost,783,Spearman,0.8076,0.8076,0.0,True
+oof_metrics_all.csv,RandomForest,5258,MAE,0.0927,0.0927,0.0,True
+oof_metrics_all.csv,RandomForest,5258,RMSE,0.1169,0.1169,0.0,True
+oof_metrics_all.csv,RandomForest,5258,R2,0.6344,0.6344,0.0,True
+oof_metrics_all.csv,RandomForest,5258,Spearman,0.792,0.792,0.0,True
+oof_metrics_all.csv,XGBoost,5258,MAE,0.0906,0.0906,0.0,True
+oof_metrics_all.csv,XGBoost,5258,RMSE,0.1148,0.1148,0.0,True
+oof_metrics_all.csv,XGBoost,5258,R2,0.6472,0.6472,0.0,True
+oof_metrics_all.csv,XGBoost,5258,Spearman,0.7982,0.7982,0.0,True

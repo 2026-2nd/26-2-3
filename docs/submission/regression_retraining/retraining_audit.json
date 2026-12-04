@@ -1,0 +1,265 @@
+{
+  "scope": "Independent re-execution of the same submitted FMA V2 regression training pipeline. Same already evaluated fixed split, not a new independent test cohort. No raw audio extraction, no System A revalidation, no CNN/GRU/MLP training, no public upload.",
+  "submission_commit": "45e1bd6056ce55f122bb7cef1d3c85a60aaa77ca",
+  "source_git_blob": "611419141666d0153c2e5b6b4a895e6020b304e0",
+  "source_sha256": "39fb4eef508f0d0b7c835a004ceea82c1b18cf305c40a5f89187bda0021d13da",
+  "run_completed": true,
+  "input_checks": {
+    "dataset": {
+      "old_sha256": "8fdebc2bfd2d596789cf43b89b671e17d498fcabb7a3a51d80d69a567c5cd6d3",
+      "new_sha256": "8fdebc2bfd2d596789cf43b89b671e17d498fcabb7a3a51d80d69a567c5cd6d3",
+      "match": true
+    },
+    "splits": {
+      "old_sha256": "bc260fe4c207e47bb89848a3dc2905c7d16dd977e33b809f363caaa4d21744c3",
+      "new_sha256": "bc260fe4c207e47bb89848a3dc2905c7d16dd977e33b809f363caaa4d21744c3",
+      "match": true
+    },
+    "metadata": {
+      "old_sha256": "dae4226f7e6799122a6a65c694e01991978ea8e7c865067f84e7daf3389a7d8e",
+      "new_sha256": "dae4226f7e6799122a6a65c694e01991978ea8e7c865067f84e7daf3389a7d8e",
+      "match": true
+    }
+  },
+  "original_environment": {
+    "run": "rf_xgb_fixed050_v1",
+    "created_kst": "2026-12-02T21:45:34+09:00",
+    "command": "python 02_modeling/regression/train_rf_xgb_fixed050.py",
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.1.3",
+      "joblib": "1.5.3"
+    },
+    "inputs_sha256": {
+      "dataset": "8fdebc2bfd2d596789cf43b89b671e17d498fcabb7a3a51d80d69a567c5cd6d3",
+      "splits": "bc260fe4c207e47bb89848a3dc2905c7d16dd977e33b809f363caaa4d21744c3",
+      "metadata": "dae4226f7e6799122a6a65c694e01991978ea8e7c865067f84e7daf3389a7d8e"
+    },
+    "n_iter": 20,
+    "cv": "GroupKFold(5, groups=artist_id) on Train",
+    "search_scoring": "neg_root_mean_squared_error",
+    "imputation_fit": "Train fold only (RF/Ridge pipeline); XGBoost native missing",
+    "test_evaluated_once_after_refit_on_train_validation": true,
+    "elapsed_sec": 330.2
+  },
+  "retraining_environment": {
+    "run": "rf_xgb_fixed050_v1",
+    "created_kst": "2026-12-04T11:12:21+09:00",
+    "command": "python 02_modeling/regression/train_rf_xgb_fixed050.py --n-iter 20 --jobs 4",
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.1.3",
+      "joblib": "1.5.3"
+    },
+    "inputs_sha256": {
+      "dataset": "8fdebc2bfd2d596789cf43b89b671e17d498fcabb7a3a51d80d69a567c5cd6d3",
+      "splits": "bc260fe4c207e47bb89848a3dc2905c7d16dd977e33b809f363caaa4d21744c3",
+      "metadata": "dae4226f7e6799122a6a65c694e01991978ea8e7c865067f84e7daf3389a7d8e"
+    },
+    "n_iter": 20,
+    "cv": "GroupKFold(5, groups=artist_id) on Train",
+    "search_scoring": "neg_root_mean_squared_error",
+    "imputation_fit": "Train fold only (RF/Ridge pipeline); XGBoost native missing",
+    "test_evaluated_once_after_refit_on_train_validation": true,
+    "elapsed_sec": 164.2
+  },
+  "execution_environment_notes": {
+    "threads": 4,
+    "PYTHONHASHSEED": "42",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "xgboost_distribution": "xgboost (not xgboost-cpu); same runtime 3.1.3"
+  },
+  "published_metric_values": 40,
+  "metric_values_matching": 40,
+  "summary_checks": {
+    "run": true,
+    "seed": true,
+    "n_total": true,
+    "split_rows": true,
+    "artist_overlap": true,
+    "features": true,
+    "target": true,
+    "selection_rule": true,
+    "threshold": true,
+    "compare_thresholds": true,
+    "n_top": true,
+    "n_top_both": true,
+    "top_both_true_top_share": true,
+    "n_true_pass": true,
+    "true_median": true,
+    "cv_rmse_best": true,
+    "best_params": true
+  },
+  "threshold_candidate_counts": [
+    {
+      "rule": "> 0.50",
+      "original": 2270,
+      "retrained": 2270,
+      "equal": true
+    },
+    {
+      "rule": "> 0.59",
+      "original": 1366,
+      "retrained": 1366,
+      "equal": true
+    },
+    {
+      "rule": "> 0.60",
+      "original": 1273,
+      "retrained": 1273,
+      "equal": true
+    },
+    {
+      "rule": "> 모델별 예측 중앙값",
+      "original": 2514,
+      "retrained": 2514,
+      "equal": true
+    }
+  ],
+  "oof_confusion_equal": true,
+  "original_selected": 2270,
+  "retrained_selected": 2270,
+  "public_aggregate_byte_checks": [
+    {
+      "file": "feature_importance.csv",
+      "original_git_blob": "c8871aec3ff66ca74a980dbd9cf51de09e7b3800",
+      "new_git_blob": "c8871aec3ff66ca74a980dbd9cf51de09e7b3800",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "genre_top_rates.csv",
+      "original_git_blob": "f3e91a46ad4b69dd1ef61fe62d1d032ec082fa5a",
+      "new_git_blob": "f3e91a46ad4b69dd1ef61fe62d1d032ec082fa5a",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "hyperparameter_search.csv",
+      "original_git_blob": "c5605afec65866e36f1623a91710cbfa4fbd2ca9",
+      "new_git_blob": "c5605afec65866e36f1623a91710cbfa4fbd2ca9",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "oof_metrics_all.csv",
+      "original_git_blob": "a1534280eb52c61817be3020a7dd19956d9caf7a",
+      "new_git_blob": "a1534280eb52c61817be3020a7dd19956d9caf7a",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "oof_prediction_histogram.csv",
+      "original_git_blob": "ce9750c4c1134a292cca50eb15646d39a09450de",
+      "new_git_blob": "ce9750c4c1134a292cca50eb15646d39a09450de",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "oof_top_both_vs_true_top.csv",
+      "original_git_blob": "09f0304a15ce46c99580533201701591c113619f",
+      "new_git_blob": "09f0304a15ce46c99580533201701591c113619f",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "rf_learning_curve.csv",
+      "original_git_blob": "036b9264c20afaf962eaa419b0f6ed05958c403e",
+      "new_git_blob": "036b9264c20afaf962eaa419b0f6ed05958c403e",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "run_audit.json",
+      "original_git_blob": "02b500f08ab684b8bce8038ad0156313db7a13e1",
+      "new_git_blob": "14390b2bcf67ae6cd964f7b19c5e59c564210b39",
+      "byte_identical": false,
+      "expected_environment_change": true
+    },
+    {
+      "file": "split_metrics_overfitting.csv",
+      "original_git_blob": "e7c17804fabe48eaaa6dc665a47e91a8408f248c",
+      "new_git_blob": "e7c17804fabe48eaaa6dc665a47e91a8408f248c",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "summary.json",
+      "original_git_blob": "14894da52913daee6be955b68a66beb92e117b95",
+      "new_git_blob": "14894da52913daee6be955b68a66beb92e117b95",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "test_genre_errors.csv",
+      "original_git_blob": "01f9a06a85230051e1b37de30c4e8cd5326370e1",
+      "new_git_blob": "01f9a06a85230051e1b37de30c4e8cd5326370e1",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "test_metrics.csv",
+      "original_git_blob": "39c3f3cd0731b319a576d43507c9800513a6e034",
+      "new_git_blob": "39c3f3cd0731b319a576d43507c9800513a6e034",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "test_near_threshold_error.csv",
+      "original_git_blob": "89c27ce12b991111b5af3693338010b10fc4afb4",
+      "new_git_blob": "89c27ce12b991111b5af3693338010b10fc4afb4",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "test_threshold050_classification.csv",
+      "original_git_blob": "8af2f402b3e2f3d16ed4e73d5386c21ce7321320",
+      "new_git_blob": "8af2f402b3e2f3d16ed4e73d5386c21ce7321320",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "threshold_sensitivity.csv",
+      "original_git_blob": "7dd8990a8af1cd2db80e7abe2ccf2ae46db2f257",
+      "new_git_blob": "7dd8990a8af1cd2db80e7abe2ccf2ae46db2f257",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "validation_metrics.csv",
+      "original_git_blob": "fee5c83fa3f7b305a39de01e89d5ead861cb7750",
+      "new_git_blob": "fee5c83fa3f7b305a39de01e89d5ead861cb7750",
+      "byte_identical": true,
+      "expected_environment_change": false
+    },
+    {
+      "file": "xgb_learning_curve.csv",
+      "original_git_blob": "a1d8dac50a68341b4eaac7041b2dc4632a3ee5ed",
+      "new_git_blob": "a1d8dac50a68341b4eaac7041b2dc4632a3ee5ed",
+      "byte_identical": true,
+      "expected_environment_change": false
+    }
+  ],
+  "public_aggregates_matching_excluding_runtime_audit": 16,
+  "original_test_prediction_file_sha256": "e47771b3fadd35a06f78c743c3b9a5220f636751f201de56af314523297564ff",
+  "new_test_prediction_file_sha256": "e8658b1ab1bed31ba5ddc55d7375904aa4b8fc521ca28bd043d69c1c447de048",
+  "test_prediction_file_byte_identical": false,
+  "limitations": [
+    "The published four-decimal metrics and counts do not establish rowwise OOF prediction identity. The original V2 per-track OOF file and original frozen model ZIP are not present for a direct numerical comparison.",
+    "The Python minor version and xgboost distribution differ; cross-environment model byte identity is not assumed.",
+    "The training code creates new local model files; these are not replacements for the frozen original System A models."
+  ],
+  "primary_reproduction_pass": true
+}

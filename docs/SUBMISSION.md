@@ -113,6 +113,10 @@ python run_all.py retrain-regression --eda-zip local_inputs/EDA_Analysis.zip --w
 
 [사전 검증 JSON](submission/preflight_audit.json)은 통합 이후 실제 수행한 원격 파일·상대경로 대조, 공개 집계의 독립 재계산 및 원래 회귀 입력 3개에 대한 Python 검증을 기록한다. 첨부 원본 FMA_LineDance_Project.zip의 데이터·split·metadata SHA-256이 최종 회귀 run_audit와 모두 일치했고, 실제 5,258행에서 아티스트 분할 간 중복이 0건이었다. 입력은 공개 Git에 추가하지 않았다. 이는 GitHub Actions 또는 전체 Python 검증기·노트북·모델 재학습을 실행한 증명이 아니다. 해당 실행 여부는 Actions 기록으로 별도 확인한다.
 
+### 별도 회귀 재학습 검증 기록 (2026-12-04)
+
+최종 제출 기준 커밋 `45e1bd6056ce55f122bb7cef1d3c85a60aaa77ca`의 원래 회귀 학습 코드를 그대로 재실행하였다. 승인된 원래 입력 3개 SHA-256 일치, 정상 종료(164.2초), 공개 집계 16개 Git blob 일치, 공개 지표표 40개 항목 일치(38개 수치 및 2개 공란), OOF 2,270곡 일치를 기록한다. 실행 환경 차이와 곡별 Test 예측 CSV 해시 불일치가 있어 행별·모델 바이너리의 동일성은 주장하지 않는다. 원래 동결 모델과 결과는 변경하지 않았다. [실제 재학습 검증 증빙](submission/regression_retraining/README.md). 공개 자료만으로 전체 재학습이 가능한 것은 아니다.
+
 ## 6. 현재 제외·제한된 연구
 
 - 2,270곡 전체 2차 판정은 최종 범위에서 제외하였다.

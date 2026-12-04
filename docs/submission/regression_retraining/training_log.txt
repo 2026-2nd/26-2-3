@@ -1,0 +1,99 @@
+rows: 3678 797 783 | artist overlap: {'train_validation': 0, 'train_test': 0, 'validation_test': 0}
+RandomForest: CV RMSE=0.1178 (99s) best={'randomforestregressor__max_depth': 12, 'randomforestregressor__max_features': 0.5, 'randomforestregressor__min_samples_leaf': 5, 'randomforestregressor__n_estimators': 457}
+XGBoost: CV RMSE=0.1159 (51s) best={'colsample_bytree': np.float64(0.6481367528520412), 'learning_rate': np.float64(0.0156447635031799), 'max_depth': 2, 'min_child_weight': 7, 'n_estimators': 720, 'reg_lambda': np.float64(5.983542473217019), 'subsample': np.float64(0.679486272613669)}
+
+[Validation]
+         model      split   n    MAE   RMSE      R2  Spearman
+  Median(기준선) validation 797 0.1684 0.2021 -0.0709       NaN
+Ridge(선형 기준선) validation 797 0.1025 0.1277  0.5723    0.7692
+ RandomForest validation 797 0.0964 0.1216  0.6121    0.7818
+      XGBoost validation 797 0.0933 0.1191  0.6281    0.7892
+
+[Test]
+         model   n    MAE   RMSE      R2  Spearman
+  Median(기준선) 783 0.1604 0.1931 -0.0081       NaN
+Ridge(선형 기준선) 783 0.0985 0.1248  0.5794    0.8031
+ RandomForest 783 0.0904 0.1131  0.6542    0.8057
+      XGBoost 783 0.0892 0.1123  0.6592    0.8076
+
+[Test > 0.50 판정]
+        model  threshold  TP  FP  FN  TN  accuracy  precision  recall     f1  n_pred_pass  n_true_pass
+RandomForest        0.5 307  64  77 335    0.8199     0.8275  0.7995 0.8132          371          384
+     XGBoost        0.5 309  72  75 327    0.8123     0.8110  0.8047 0.8078          381          384
+
+ {
+ "run": "rf_xgb_fixed050_v1",
+ "seed": 42,
+ "n_total": 5258,
+ "split_rows": {
+  "train": 3678,
+  "validation": 797,
+  "test": 783
+ },
+ "artist_overlap": {
+  "train_validation": 0,
+  "train_test": 0,
+  "validation_test": 0
+ },
+ "features": [
+  "tempo_bpm",
+  "beat_regularity",
+  "onset_density",
+  "onset_strength_mean",
+  "rms_mean",
+  "rms_std",
+  "low_band_power_ratio",
+  "spectral_centroid_mean",
+  "spectral_bandwidth_mean",
+  "spectral_rolloff_mean",
+  "zero_crossing_rate_mean",
+  "spectral_flatness_mean",
+  "mfcc2_mean",
+  "percussive_energy_ratio",
+  "beat_clarity",
+  "tempo_missing",
+  "regularity_missing"
+ ],
+ "target": "danceability",
+ "selection_rule": "RF·XGB 모두 OOF 예측 Danceability > 0.50 (top_both)",
+ "threshold": 0.5,
+ "compare_thresholds": [
+  0.59,
+  0.6
+ ],
+ "median_pred_reference_only": {
+  "RandomForest": 0.477496117475689,
+  "XGBoost": 0.47963398694992065
+ },
+ "n_top": {
+  "RandomForest": 2357,
+  "XGBoost": 2410
+ },
+ "n_top_both": 2270,
+ "top_both_true_top_share": 0.8278,
+ "n_true_pass": 2485,
+ "true_median": 0.4849,
+ "cv_rmse_best": {
+  "RandomForest": 0.1178,
+  "XGBoost": 0.1159
+ },
+ "best_params": {
+  "RandomForest": {
+   "max_depth": 12,
+   "max_features": 0.5,
+   "min_samples_leaf": 5,
+   "n_estimators": 457
+  },
+  "XGBoost": {
+   "colsample_bytree": 0.6481367528520412,
+   "learning_rate": 0.0156447635031799,
+   "max_depth": 2,
+   "min_child_weight": 7,
+   "n_estimators": 720,
+   "reg_lambda": 5.983542473217019,
+   "subsample": 0.679486272613669
+  }
+ }
+}
+public results -> 02_modeling/regression/results
+local-only     -> results/modeling_rf_xgb_fixed050_v1 | models/rf_xgb_fixed050_v1

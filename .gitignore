@@ -272,3 +272,9 @@ data/original/data/pipeline/raw/
 /results/recommendation_window_sensitivity/reference_15_feature_window_differences.csv
 /results/recommendation_window_sensitivity/window_sensitivity_summary.json
 /results/modeling/selected_model_shap_meta.json
+
+# Final submission: all stage-local inputs and evaluation outputs remain private.
+**/local_only/
+**/private_inputs/
+**/private_data/
+**/local_inputs/

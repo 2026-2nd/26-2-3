@@ -26,7 +26,7 @@ flowchart TD
 
 ## 실행 (Windows + VSCode, PowerShell)
 
-Python 3.12, FFmpeg PATH 설정 및 Git의 LF 유지가 필요하다. 기존 환경과 새 환경의 numba/llvmlite 고정 버전이 다르므로 별도 venv를 사용한다. 이 실행 안내의 정확한 Python 3.12/Windows 환경은 아직 실측 검증하지 않았다. 검증 환경 및 버전 차이는 아래 결과 JSON에 기록했다.
+Python 3.12, FFmpeg PATH 설정 및 Git의 LF 유지가 필요하다. 기존 환경과 새 환경의 numba/llvmlite 고정 버전이 다르므로 별도 venv를 사용한다. PR #11 당시에는 해당 Windows 환경을 실측하지 않았다. 이후 PR #15에서 Windows 11 30곡 실제 평가를 수행했다([집계](../04_validation/system_a/summary.json)). 검증 환경 및 버전 차이는 아래 결과 JSON에 기록했다.
 
 ```powershell
 py -3.12 -m venv local_inputs/.venv-system-a-clip30
@@ -58,7 +58,9 @@ python -m unittest discover -s integration/tests -v
 python integration/verify_regression.py --eda-zip "C:\path\EDA_Analysis.zip" --model-zip "C:\path\Repo_02_modeling_regression.zip"
 ```
 
-미수행: 최신 OOF 선별 2,270곡의 전수 적용, FMA 다운로드, CNN 비교, 선정용 30곡 평가, 청중 실험, REMIX, 시스템 선정. 901곡 재계산 수치는 초급 음악의 실제 정확도가 아니다. Issue #9의 전체 완료 여부는 후속 검토·실험에 따라 결정한다.
+PR #11 시점 미수행 기록: 최신 OOF 선별 2,270곡의 전수 적용, FMA 다운로드, CNN 비교, 선정용 30곡 평가, 청중 실험, REMIX, 시스템 선정. 901곡 재계산 수치는 초급 음악의 실제 정확도가 아니다. Issue #9의 전체 완료 여부는 후속 검토·실험에 따라 결정한다.
+
+현재는 PR #12·#14~#17·#19의 REMIX와 비교·평가가 반영되었으며 2,270곡 전수 2차 판정은 범위에서 제외했다. 청중 5곡은 미실행이다. [최신 상태](../docs/PROJECT_STATUS.md) · [제출용 안내](../docs/SUBMISSION.md).
 
 ## PR #11 리뷰 반영
 

@@ -1,6 +1,6 @@
 # 설치 및 실행 안내
 
-기준일: 2026-12-04. PR #19 병합 및 Issue #9 종료 이후의 Research V2 현황. 기준 커밋: `019e01e7b7ff8f8a5d107c6a28e218cd11a27f24`.
+기준일: 2026-12-04. 최종 연구 통합 PR #21 병합 완료. 기준 커밋: `b596e51dd5b05180ddd35dc9af9d3bbb3b901301`. 공개 검증 및 통합 실행은 [제출용 안내](SUBMISSION.md)를 먼저 확인한다.
 
 ## 1. 목적별 진입점
 
@@ -19,10 +19,10 @@
 
 Python 3.12 계열, Git, PATH에 FFmpeg를 준비한다. Anaconda는 사용하지 않아도 된다. 코드/계약 해시 검사 때문에 자동 CRLF 변환을 피한다. 이미 복제했다면 기존 작업 파일 위에 새로 복제하지 않는다.
 
-현재 V2 통합 브랜치의 준비 예시:
+최종 main 기준 준비 예시:
 
 ~~~powershell
-git clone -c core.autocrlf=false -b research-v2 https://github.com/2026-2nd/26-2-3.git
+git clone -c core.autocrlf=false https://github.com/2026-2nd/26-2-3.git
 cd 26-2-3
 git rev-parse HEAD
 py -3.12 -m venv local_inputs/.venv-system-a-clip30
@@ -30,7 +30,7 @@ py -3.12 -m venv local_inputs/.venv-system-a-clip30
 ffmpeg -version
 ~~~
 
-최종 main 병합 후에는 실제 제출 커밋을 기준으로 실행한다. `local_inputs/`에 검증된 팀 내부 원본 ZIP을 공급한다.
+실제 제출 커밋을 기준으로 실행한다. `local_inputs/`에 검증된 팀 내부 원본 ZIP을 공급한다.
 
 | 파일 | 역할 |
 | --- | --- |

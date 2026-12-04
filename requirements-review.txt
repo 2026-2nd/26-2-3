@@ -1,0 +1,5 @@
+# Public review environment; no audio or model dependencies.
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.29.5
+ipython==8.32.0

@@ -1,0 +1,67 @@
+{
+  "created_date_kst": "2026-12-03",
+  "purpose": "Preserve three legacy audio feature definitions; no new model or scientific validation",
+  "extractor_version": "legacy_full_audio_three_features_v1",
+  "sources": [
+    {
+      "component": "tempo",
+      "archive": "team3_fma_rhythm_ablation.zip",
+      "member": "support/previous_extract.py",
+      "sha256": "eb630c844b26bac2ec690526e0c2577b42ddf5f374c0544c5b41e005327ddc0f"
+    },
+    {
+      "component": "pulse",
+      "archive": "team3_fma_rhythm_ablation.zip",
+      "member": "extract_rhythm.py",
+      "sha256": "885724cf998da25096cf80c3b6ddcd7f53d1fcabe51da532d81251003a86aa21"
+    },
+    {
+      "component": "deficit",
+      "archive": "onbeat_support_results.zip",
+      "member": "fma_support/extract.py",
+      "sha256": "155e3b0b7f1b804c1cff01540d6351b397e5fc333ca897c2003680bb7a4d8b0b"
+    },
+    {
+      "component": "grid",
+      "archive": "onbeat_support_results.zip",
+      "member": "rhythm_evidence/deps/eight_v2/run.py",
+      "sha256": "d60b80c2e691f97e096cc182814a76a3c8b9c976ae44b22f6c9c8205d787ad28"
+    }
+  ],
+  "preserved": [
+    "full decoded file, 22050 Hz mono float32",
+    "original unbounded interpolated tempo output",
+    "librosa 0.11.0 pulse onset and ACF lags 11..86",
+    "original four replacement beat functions and grid conditions",
+    "last beat excluded from support, inclusive scale slice and Python round",
+    "frozen S reference, formula, beginner cutoff and binary labels"
+  ],
+  "engineering_changes": [
+    "omit unused baseline features and HPSS result",
+    "omit unused 8-beat phase scoring after identical grid eligibility checks",
+    "restore patched beat functions in finally and serialize own beat calls",
+    "explicit manifest API, exclusive new outputs, per-row status and local audit"
+  ],
+  "reference_sha256": "e1f04a0215f04a53518c54d8f53d0d0f8f578330868b62afa79b43c0926dcd01",
+  "prior_rule_config_sha256": "90aabb168c3e8522a95a5682c8cdb764239c457b905c670a06a654c2315cdc1b",
+  "reviewed_repository": "2026-2nd/26-2-3",
+  "reviewed_base": "research-v2",
+  "reviewed_commit": "683b7324873f76fe6acd69bbae96a174cbe77d8e",
+  "historical_audio_environment": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "2.2.3",
+    "librosa": "0.11.0",
+    "numba": "0.68.1",
+    "ffmpeg_version": "not recorded in supplied environment file"
+  },
+  "public_scope": "source code, specifications, synthetic checks only; no music or track-level outputs",
+  "initial_reviewed_commit": "ca6428f4c99a641842bd1e0bcb8cf26aa39eac6c",
+  "mac_package_refresh": {
+    "reason": "PR #6 merged into research-v2; add documented feature-selection rationale and a Mac staging guide",
+    "extraction_code_changed": false,
+    "rule_config_changed": false,
+    "new_research_experiment": false,
+    "verified_existing_document_blobs_unchanged": true
+  }
+}

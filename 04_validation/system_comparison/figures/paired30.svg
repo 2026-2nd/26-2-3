@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-label="Paired 30-track comparison">
+<rect width="840" height="450" rx="14" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#172334">
+<text x="30" y="36" font-size="24" font-weight="bold">System A vs CNN | same PCM</text>
+<text x="30" y="62" font-size="14" fill="#475569">Collection-label agreement, exploratory cohort (not independent test)</text>
+<text x="30" y="105" font-size="17" font-weight="bold">All 30 tracks</text>
+<text x="30" y="147" font-size="15">System A</text>
+<rect x="145.000" y="125" width="242.667" height="32" fill="#167b72"/>
+<text x="266.333" y="147" text-anchor="middle" font-size="14" fill="#ffffff">14</text>
+<rect x="387.667" y="125" width="156.000" height="32" fill="#9aa8b8"/>
+<text x="465.667" y="147" text-anchor="middle" font-size="14" fill="#172334">9</text>
+<rect x="543.667" y="125" width="121.333" height="32" fill="#dfc59a"/>
+<text x="604.333" y="147" text-anchor="middle" font-size="14" fill="#172334">7</text>
+<text x="685" y="147" font-size="15" font-weight="bold">46.7%</text>
+<text x="30" y="193" font-size="15">CNN</text>
+<rect x="145.000" y="171" width="190.667" height="32" fill="#167b72"/>
+<text x="240.333" y="193" text-anchor="middle" font-size="14" fill="#ffffff">11</text>
+<rect x="335.667" y="171" width="329.333" height="32" fill="#9aa8b8"/>
+<text x="500.333" y="193" text-anchor="middle" font-size="14" fill="#172334">19</text>
+<text x="685" y="193" font-size="15" font-weight="bold">36.7%</text>
+<text x="30" y="260" font-size="17" font-weight="bold">Common 23 tracks labeled by System A</text>
+<text x="30" y="302" font-size="15">System A</text>
+<rect x="145.000" y="280" width="316.522" height="32" fill="#167b72"/>
+<text x="303.261" y="302" text-anchor="middle" font-size="14" fill="#ffffff">14</text>
+<rect x="461.522" y="280" width="203.478" height="32" fill="#9aa8b8"/>
+<text x="563.261" y="302" text-anchor="middle" font-size="14" fill="#172334">9</text>
+<text x="685" y="302" font-size="15" font-weight="bold">60.9%</text>
+<text x="30" y="348" font-size="15">CNN</text>
+<rect x="145.000" y="326" width="180.870" height="32" fill="#167b72"/>
+<text x="235.435" y="348" text-anchor="middle" font-size="14" fill="#ffffff">8</text>
+<rect x="325.870" y="326" width="339.130" height="32" fill="#9aa8b8"/>
+<text x="495.435" y="348" text-anchor="middle" font-size="14" fill="#172334">15</text>
+<text x="685" y="348" font-size="15" font-weight="bold">34.8%</text>
+<rect x="30" y="409" width="14" height="14" fill="#167b72"/><text x="51" y="421" font-size="14">Correct</text>
+<rect x="190" y="409" width="14" height="14" fill="#9aa8b8"/><text x="211" y="421" font-size="14">Incorrect</text>
+<rect x="350" y="409" width="14" height="14" fill="#dfc59a"/><text x="371" y="421" font-size="14">No decision</text>
+</g></svg>

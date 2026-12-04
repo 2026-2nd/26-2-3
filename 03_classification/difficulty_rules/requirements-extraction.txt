@@ -1,0 +1,8 @@
+# Python 3.12. Tested separately from the existing regression environment.
+# System dependency: ffmpeg on PATH. Do not install into a frozen model environment.
+numpy==2.3.5
+scipy==1.17.0
+librosa==0.11.0
+soundfile==0.13.1
+numba==0.63.1
+llvmlite==0.46.0

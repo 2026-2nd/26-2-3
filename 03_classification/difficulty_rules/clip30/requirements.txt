@@ -1,0 +1,8 @@
+# Python 3.12; isolated from the frozen regression/CNN environment.
+# Install FFmpeg separately (Mac: brew install ffmpeg).
+numpy==2.3.5
+scipy==1.17.0
+librosa==0.11.0
+soundfile==0.13.1
+numba==0.62.1
+llvmlite==0.45.1

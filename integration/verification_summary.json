@@ -1,0 +1,66 @@
+{
+  "scope": "integration software and frozen-artifact parity only; no 30-song evaluation or CNN comparison",
+  "source_hash_matches": 6,
+  "frozen_artifact_hash_matches": 3,
+  "unit_tests": {
+    "passed": 9,
+    "failed": 0,
+    "test_type": "synthetic/mocked contract tests"
+  },
+  "model_parity": {
+    "rows": 783,
+    "models": {
+      "RandomForest": {
+        "max_absolute_prediction_difference": 4.440892098500626e-16,
+        "threshold_decision_disagreements": 0
+      },
+      "XGBoost": {
+        "max_absolute_prediction_difference": 2.973403934181107e-08,
+        "threshold_decision_disagreements": 0
+      }
+    },
+    "tolerance": 1e-06,
+    "check": "saved_FMA_test_prediction_parity",
+    "retrained": false
+  },
+  "smoke": {
+    "real_music_tracks": 3,
+    "real_track_decision_counts": {
+      "labeled_X": 2,
+      "not_selected": 1,
+      "hold": 0
+    },
+    "error_case_tracks": 2,
+    "error_cases_held": 2,
+    "real_output_repeat_identical_rows": 3,
+    "sha256_overlap_with_30_original_mp3": 0,
+    "overlap_check_limitation": "byte hashes only, not audio fingerprint",
+    "cli_exit_code": 2,
+    "exit_reason": "expected hold on intentionally invalid inputs"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.1.3",
+      "joblib": "1.5.3",
+      "librosa": "0.11.0",
+      "numba": "0.65.1",
+      "llvmlite": "0.47.0",
+      "soundfile": "0.13.1"
+    },
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "integration_code_sha256": "a370d56288afd18a5c23201393ae8899ba2ac699a6ae9ac14eb46f032ac20e11",
+  "contract_sha256": "687fadd6955b3106f85665b07e91237b370a0f8ee0ae522a8b67a2a825850367",
+  "limitations": [
+    "Python 3.12 / Windows environment not tested",
+    "exact pinned extraction dependencies not recreated: numba and llvmlite versions differ in local runtime",
+    "no actual 30-song evaluation, no CNN or human ground truth in smoke",
+    "no full FMA audio re-extraction"
+  ]
+}

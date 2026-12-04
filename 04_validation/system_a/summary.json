@@ -1,0 +1,100 @@
+{
+  "system_id": "system_a_rf_xgb_s_clip30_v1",
+  "label_version": "beginner_binary_clip30_v1",
+  "n_total": 30,
+  "n_labeled": 23,
+  "correct_labeled": 14,
+  "incorrect_labeled": 9,
+  "coverage": 0.7666666666666667,
+  "overall_correct_fraction": 0.4666666666666667,
+  "accuracy_labeled_only": 0.6086956521739131,
+  "balanced_accuracy_labeled_only": 0.6076923076923078,
+  "macro_f1_labeled_only": 0.6057142857142856,
+  "confusion_matrix_labeled_only_true_rows_pred_columns_X_O": {
+    "X": {
+      "X": 6,
+      "O": 4
+    },
+    "O": {
+      "X": 5,
+      "O": 8
+    }
+  },
+  "by_cohort": {
+    "beginner": {
+      "O": 8,
+      "X": 5,
+      "not_selected": 2,
+      "hold": 0
+    },
+    "advanced": {
+      "O": 4,
+      "X": 6,
+      "not_selected": 5,
+      "hold": 0
+    }
+  },
+  "verification": {
+    "n_gate_recomputed": 30,
+    "n_s_recomputed": 23,
+    "max_s_absolute_error": 0.0,
+    "n_same_pcm_selected": 23,
+    "n_model_artifact_hashes_verified": 2,
+    "reference_and_calibration_hashes_verified": true,
+    "unique_input_file_hashes": 30,
+    "unique_analysis_pcm_hashes": 30,
+    "fresh_audio_inference": false
+  },
+  "run_provenance": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.1.3",
+      "joblib": "1.5.3",
+      "librosa": "0.11.0",
+      "numba": "0.62.1",
+      "llvmlite": "0.45.1",
+      "soundfile": "0.13.1",
+      "distribution:xgboost": null,
+      "distribution:xgboost-cpu": "3.1.3"
+    },
+    "ffmpeg": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "started_at_utc": "2026-12-03T10:31:10.635506+00:00",
+    "finished_at_utc": "2026-12-03T10:34:21.475268+00:00",
+    "contract_sha256": "a05de3c9098a0a911b63556d3f3eb3dd07d3b55f3078910004e9c3b208990e02",
+    "integration_code_sha256": "3350330b016e06fb98229c955c52998d345d288b1ce78f4ee3794c5ee1735160",
+    "model_sha256": {
+      "RandomForest": "405a602d2244f26fd4ff44a32c298589617b86583472c2d616d4a08fcd2409ef",
+      "XGBoost": "9fceedc944b60b045368fad425be84be14b2ab250e192046492d662073ee3a8a"
+    },
+    "reference_sha256": "d07a21dd019b3b8373108fea2ac2c0b3282ff9d7c8d3cf83946ce7bafca8d6c7",
+    "config_sha256": "77b51ee87bd0dd468bd7c3c344381700d82b8a4f9902dea38355c0b7e53a1498",
+    "calibration_sha256": "775170a9af64ab68ec3db36d17c0789e3492972e2fde3758683191f1ed3d566e",
+    "source_git_blobs": {
+      "src/extract_features_15.py": "1e7419ee46db8f5111a7991f72a685fb352bab0f",
+      "data/original/data/pipeline/extract_features.py": "21426ef7c9eab9be99ac15bd0999f075f46958a5",
+      "02_modeling/regression/train_rf_xgb_fixed050.py": "611419141666d0153c2e5b6b4a895e6020b304e0",
+      "03_classification/difficulty_rules/feature_extraction.py": "28a5b02d027cc11fd84f7dc35239094be8ffa0be",
+      "03_classification/difficulty_rules/difficulty_scoring.py": "0ded6ebf00252d83afea4a72edb04b8865dec434",
+      "03_classification/difficulty_rules/specification/rule_config.json": "38155ca284514e26e858e63a99a594a360c10342",
+      "integration/predict.py": "ec9e249ee6b9564e542a4976db44442f9be6ff0b",
+      "integration/system_a_contract.json": "3dd8eea04fb35a8717b40ea107f521203fbb87af",
+      "integration/prepare_local_inputs.py": "b6f428bff8cd399c58e5113f296bf34705f342d4",
+      "03_classification/difficulty_rules/clip30/features.py": "767c8ea90add2bd162572211d5e0255225895563",
+      "03_classification/difficulty_rules/clip30/scoring.py": "5dbdfcc6505cd812dcff563506456193b0d022d2",
+      "03_classification/difficulty_rules/clip30/frozen_checks.py": "997f04b1f471ed134e5717feb6f7f3a80fbb815f",
+      "03_classification/difficulty_rules/clip30/config_30s.json": "6c6ab490f387142fb0878a12a7f0f45c05fdb9f7",
+      "03_classification/difficulty_rules/clip30/calibration_30s.json": "f063a3359a4c70a4f91824c85c704cc8421e3fef"
+    },
+    "audio_scope": "clip",
+    "ground_truth_used": false,
+    "model_retrained": false,
+    "reference_refitted": false
+  },
+  "prediction_csv_sha256": "673aa80fae648ef482e320d6518a554cd1815bf7920907091ee75bf52930e77f",
+  "note": "Exploratory selection cohort; collection labels are proxies; abstentions not relabeled X. No CNN paired comparison in this run."
+}

@@ -1,0 +1,3 @@
+# Separate environment; do not combine the two incompatible numba/llvmlite pins.
+-r ../02_modeling/regression/requirements.txt
+-r ../03_classification/difficulty_rules/clip30/requirements.txt

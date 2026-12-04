@@ -1,0 +1,12 @@
+local_only/
+__pycache__/
+*.py[cod]
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.npy
+*.pt
+*.pth
+*.zip
